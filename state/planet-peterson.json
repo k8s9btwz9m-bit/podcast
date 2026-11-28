@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "Lp-JjG7ThcQ",
+      "title": "Clueless Guest",
+      "published": "2026-11-28T19:00:30+00:00",
+      "description": "My websites\nhttps://www.planetpetersonscience.com/\nhttps://www.ericpetersonbooks.com/\n-------------------------------------------------------------------\nPATREON (comes with ad-free videos and free stuff)\nhttps://patreon.com/planetpeterson\n-------------------------------------------------------------------\nBOOKS, MERCH, AND MORE\nhttps://planetpeterson.myshopify.com/\nhttps://www.ericpetersonbooks.com/\nhttps://www.paypal.com/paypalme/planetpeterson\nhttps://account.venmo.com/u/Eric-Peterson-532\n -------------------------------------------------------------------\nSOCIAL MEDIA\nhttps://discord.gg/qyA6CVGFNz\nhttps://www.instagram.com/planetpeterson/\nhttps://www.tiktok.com/@planet_peterson\nhttps://x.com/PetersonPlanet\n -------------------------------------------------------------------\nWant to send me something? \nPO Box 212 Visalia CA, 93279 (if using FedEx or UPS send to 111 W Acequia Ave, 212 Visalia CA, 93291)\nIMPORTANT: If you send me something, please email me at planetpetersonscience@gmail.com (I don't check my PO Box often)",
+      "file": "Lp-JjG7ThcQ.mp3",
+      "image": "Lp-JjG7ThcQ.jpg",
+      "chapters": 0,
+      "tagliati_s": 1,
+      "duration": 820
+    },
+    {
       "id": "lklB2n6bHF0",
       "title": "Evolution Denier Can't Even Formulate a Question",
       "published": "2026-11-25T19:00:26+00:00",
@@ -65,17 +76,6 @@
       "chapters": 1,
       "tagliati_s": 0,
       "duration": 647
-    },
-    {
-      "id": "Zpd66yGxLVI",
-      "title": "Guest Brings a Spork to a Knife Fight",
-      "published": "2026-11-20T19:15:06+00:00",
-      "description": "My websites\nhttps://www.planetpetersonscience.com/\nhttps://www.ericpetersonbooks.com/\n-------------------------------------------------------------------\nPATREON (comes with ad-free videos and free stuff)\nhttps://patreon.com/planetpeterson\n-------------------------------------------------------------------\nBOOKS, MERCH, AND MORE\nhttps://planetpeterson.myshopify.com/\nhttps://www.ericpetersonbooks.com/\nhttps://www.paypal.com/paypalme/planetpeterson\nhttps://account.venmo.com/u/Eric-Peterson-532\n -------------------------------------------------------------------\nSOCIAL MEDIA\nhttps://discord.gg/qyA6CVGFNz\nhttps://www.instagram.com/planetpeterson/\nhttps://www.tiktok.com/@planet_peterson\nhttps://x.com/PetersonPlanet\n -------------------------------------------------------------------\nWant to send me something? \nPO Box 212 Visalia CA, 93279 (if using FedEx or UPS send to 111 W Acequia Ave, 212 Visalia CA, 93291)\nIMPORTANT: If you send me something, please email me at planetpetersonscience@gmail.com (I don't check my PO Box often)",
-      "file": "Zpd66yGxLVI.mp3",
-      "image": "Zpd66yGxLVI.jpg",
-      "chapters": 1,
-      "tagliati_s": 0,
-      "duration": 688
     }
   ],
   "skipped": [
@@ -155,6 +155,7 @@
     "YdwOkSnHB7o",
     "Z6S0y1w36i0",
     "ZFxxChBzZmQ",
+    "Zpd66yGxLVI",
     "_szVtisiSEo",
     "bGrb_U3uQvs",
     "bb7irrZglf8",

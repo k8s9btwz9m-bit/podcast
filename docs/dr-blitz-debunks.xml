@@ -7,7 +7,7 @@
     <description>Clip e debunking dal canale Dr. Blitz. Audio dei video del canale YouTube.</description>
     <link>https://www.youtube.com/channel/UCRuS9fWBnGbCzKdgcJp_owQ</link>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:14:38 +0000</lastBuildDate>
     <atom:link href="https://k8s9btwz9m-bit.github.io/podcast/dr-blitz-debunks.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://k8s9btwz9m-bit.github.io/podcast/cover-dr-blitz-debunks.jpg</url>
@@ -20,6 +20,19 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Creationist defends Noah’s flood until I ask about KOALAS</title>
+      <description>I asked what the koalas ate on the way to Australia and he suggested a bridge. Recorded 11/12/2026.</description>
+      <itunes:summary>I asked what the koalas ate on the way to Australia and he suggested a bridge. Recorded 11/12/2026.</itunes:summary>
+      <pubDate>Sat, 28 Nov 2026 14:00:19 +0000</pubDate>
+      <guid isPermaLink="false">yt-eCsLuDIV9pY</guid>
+      <link>https://www.youtube.com/watch?v=eCsLuDIV9pY</link>
+      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/eCsLuDIV9pY.mp3" length="16209389" type="audio/mpeg"/>
+      <itunes:duration>00:50:51</itunes:duration>
+      <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/eCsLuDIV9pY.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Creationist starts explaining the rules of MAGIC</title>
       <description>I granted him magic for the sake of argument and apparently I still needed someone to do it. Recorded 11/12/2026.
@@ -371,65 +384,6 @@ Musicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.</itunes:summa
       <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/1BffPVQSutI.mp3" length="10230577" type="audio/mpeg"/>
       <itunes:duration>00:31:41</itunes:duration>
       <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/1BffPVQSutI.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Flat earther FAILS at philbro arguments</title>
-      <description>Man, never seen such an incompetent philbro who was also a flat earther. Recorded 11/5/2026.
-
------------------------------
-
-MAIN CHANNEL
-https://www.youtube.com/@blitzphd
------------------------------
-WEBSITE
-https://blitz.phd
------------------------------
-SUPPORT STREAM:
-https://cash.app/$blitzphd
-https://buymeacoffee.com/drblitzphd
------------------------------
-SOCIAL MEDIA:
-TikTok: https://www.tiktok.com/@blitzphd
-Instagram: https://www.instagram.com/blitzphd/
-Discord: https://discord.com/invite/cj5ZFU6Afx
-Linktree: https://linktr.ee/drblitzphd
-
-SONG CREDIT:
-Lyrics by: GretchenZ 
-Produced by: DJ ARPY
-Musicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.</description>
-      <itunes:summary>Man, never seen such an incompetent philbro who was also a flat earther. Recorded 11/5/2026.
-
------------------------------
-
-MAIN CHANNEL
-https://www.youtube.com/@blitzphd
------------------------------
-WEBSITE
-https://blitz.phd
------------------------------
-SUPPORT STREAM:
-https://cash.app/$blitzphd
-https://buymeacoffee.com/drblitzphd
------------------------------
-SOCIAL MEDIA:
-TikTok: https://www.tiktok.com/@blitzphd
-Instagram: https://www.instagram.com/blitzphd/
-Discord: https://discord.com/invite/cj5ZFU6Afx
-Linktree: https://linktr.ee/drblitzphd
-
-SONG CREDIT:
-Lyrics by: GretchenZ 
-Produced by: DJ ARPY
-Musicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.</itunes:summary>
-      <pubDate>Fri, 20 Nov 2026 14:00:32 +0000</pubDate>
-      <guid isPermaLink="false">yt-aXAJRkUkXTo</guid>
-      <link>https://www.youtube.com/watch?v=aXAJRkUkXTo</link>
-      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/aXAJRkUkXTo.mp3" length="7221342" type="audio/mpeg"/>
-      <itunes:duration>00:21:40</itunes:duration>
-      <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/aXAJRkUkXTo.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

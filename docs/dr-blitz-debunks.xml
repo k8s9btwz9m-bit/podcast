@@ -7,7 +7,7 @@
     <description>Clip e debunking dal canale Dr. Blitz. Audio dei video del canale YouTube.</description>
     <link>https://www.youtube.com/channel/UCRuS9fWBnGbCzKdgcJp_owQ</link>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:56:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:00:25 +0000</lastBuildDate>
     <atom:link href="https://k8s9btwz9m-bit.github.io/podcast/dr-blitz-debunks.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://k8s9btwz9m-bit.github.io/podcast/cover-dr-blitz-debunks.jpg</url>
@@ -20,6 +20,19 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Conspiracy theories debunked in 2 minutes</title>
+      <description>Why would you believe these things when you can believe true *and* cool things at the same time? #flatearth #conspiracy #physics #debunked</description>
+      <itunes:summary>Why would you believe these things when you can believe true *and* cool things at the same time? #flatearth #conspiracy #physics #debunked</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 17:00:21 +0000</pubDate>
+      <guid isPermaLink="false">yt-PKOtXrF15uk</guid>
+      <link>https://www.youtube.com/watch?v=PKOtXrF15uk</link>
+      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/PKOtXrF15uk.mp3" length="792143" type="audio/mpeg"/>
+      <itunes:duration>00:02:06</itunes:duration>
+      <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/PKOtXrF15uk.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>BRAINLET theist gets DEMOLISHED by atheism</title>
       <description>Rasputin was super mega good faith and I'd love to have him on again. Recorded 11/19/2026.
@@ -325,65 +338,6 @@ Musicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.</itunes:summa
       <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/GW4z90ChfKg.mp3" length="13186764" type="audio/mpeg"/>
       <itunes:duration>00:40:39</itunes:duration>
       <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/GW4z90ChfKg.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Conspiracy lady has BREAK from reality mid-conversation</title>
-      <description>She was one of the interlocutors of all time. Recorded 11/6/2026.
-
------------------------------
-
-MAIN CHANNEL
-https://www.youtube.com/@blitzphd
------------------------------
-WEBSITE
-https://blitz.phd
------------------------------
-SUPPORT STREAM:
-https://cash.app/$blitzphd
-https://buymeacoffee.com/drblitzphd
------------------------------
-SOCIAL MEDIA:
-TikTok: https://www.tiktok.com/@blitzphd
-Instagram: https://www.instagram.com/blitzphd/
-Discord: https://discord.com/invite/cj5ZFU6Afx
-Linktree: https://linktr.ee/drblitzphd
-
-SONG CREDIT:
-Lyrics by: GretchenZ 
-Produced by: DJ ARPY
-Musicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.</description>
-      <itunes:summary>She was one of the interlocutors of all time. Recorded 11/6/2026.
-
------------------------------
-
-MAIN CHANNEL
-https://www.youtube.com/@blitzphd
------------------------------
-WEBSITE
-https://blitz.phd
------------------------------
-SUPPORT STREAM:
-https://cash.app/$blitzphd
-https://buymeacoffee.com/drblitzphd
------------------------------
-SOCIAL MEDIA:
-TikTok: https://www.tiktok.com/@blitzphd
-Instagram: https://www.instagram.com/blitzphd/
-Discord: https://discord.com/invite/cj5ZFU6Afx
-Linktree: https://linktr.ee/drblitzphd
-
-SONG CREDIT:
-Lyrics by: GretchenZ 
-Produced by: DJ ARPY
-Musicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.</itunes:summary>
-      <pubDate>Mon, 23 Nov 2026 14:00:33 +0000</pubDate>
-      <guid isPermaLink="false">yt-XmAEB3fXxCQ</guid>
-      <link>https://www.youtube.com/watch?v=XmAEB3fXxCQ</link>
-      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/XmAEB3fXxCQ.mp3" length="8214356" type="audio/mpeg"/>
-      <itunes:duration>00:25:15</itunes:duration>
-      <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/XmAEB3fXxCQ.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

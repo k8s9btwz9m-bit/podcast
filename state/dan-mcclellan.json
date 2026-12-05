@@ -305,5 +305,12 @@
       "date": "2026-12-03T19:01:20.877388+00:00"
     }
   },
-  "falliti": {}
+  "falliti": {
+    "SuoJvWoY5H4": {
+      "title": "Who was the deceiver in Eden?",
+      "reason": "ERROR: unable to download video data: HTTP Error 403: Forbidden",
+      "tentativi": 1,
+      "date": "2026-12-05T07:00:29.710412+00:00"
+    }
+  }
 }

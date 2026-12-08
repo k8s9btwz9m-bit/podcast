@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "ZvVplL9p1Qk",
+      "title": "Flat earther picks a fight with my PHONE",
+      "published": "2026-12-08T14:00:17+00:00",
+      "description": "He refused to look at evidence that was literally staring him in the face. Recorded 11/23/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
+      "file": "ZvVplL9p1Qk.mp3",
+      "image": "ZvVplL9p1Qk.jpg",
+      "chapters": 0,
+      "tagliati_s": 1,
+      "duration": 1397
+    },
+    {
       "id": "kosYqcElnqI",
       "title": "Moon landing denier gives Neil Armstrong a 5% success rate",
       "published": "2026-12-07T14:00:13+00:00",
@@ -65,17 +76,6 @@
       "chapters": 0,
       "tagliati_s": 0,
       "duration": 3051
-    },
-    {
-      "id": "ZbOtelx-M7Q",
-      "title": "Creationist starts explaining the rules of MAGIC",
-      "published": "2026-11-27T14:00:11+00:00",
-      "description": "I granted him magic for the sake of argument and apparently I still needed someone to do it. Recorded 11/12/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
-      "file": "ZbOtelx-M7Q.mp3",
-      "image": "ZbOtelx-M7Q.jpg",
-      "chapters": 0,
-      "tagliati_s": 1,
-      "duration": 1388
     }
   ],
   "skipped": [
@@ -83,6 +83,7 @@
     "3ZezwQhpuAM",
     "45JDJEIw6f4",
     "47o36MXPfew",
+    "4l7CkmVPp6E",
     "4xYaE557huI",
     "6MANUMx6GRQ",
     "EbKqb0tuaLY",
@@ -191,6 +192,7 @@
     "XnsRjHcljhs",
     "XxzntyUEkRs",
     "YnGDJ_cW3pM",
+    "ZbOtelx-M7Q",
     "aE6D_Mr13og",
     "aXAJRkUkXTo",
     "atFEvhQ7LVI",
@@ -304,6 +306,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-07T19:00:50.055326+00:00"
+    },
+    "4l7CkmVPp6E": {
+      "title": "YOU vs. PHYSICS - Ask a Physicist with Dr. Blitz [12/8/2026] [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-08T19:00:12.162558+00:00"
     }
   },
   "falliti": {}

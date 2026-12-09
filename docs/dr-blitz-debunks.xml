@@ -7,7 +7,7 @@
     <description>Clip e debunking dal canale Dr. Blitz. Audio dei video del canale YouTube.</description>
     <link>https://www.youtube.com/channel/UCRuS9fWBnGbCzKdgcJp_owQ</link>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:00:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:00:53 +0000</lastBuildDate>
     <atom:link href="https://k8s9btwz9m-bit.github.io/podcast/dr-blitz-debunks.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://k8s9btwz9m-bit.github.io/podcast/cover-dr-blitz-debunks.jpg</url>
@@ -20,6 +20,65 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Theist thinks atheism opens the door to WARP DRIVE</title>
+      <description>It kinda came out of left field, didn't it? Recorded 11/27/2026.
+
+-----------------------------
+
+MAIN CHANNEL
+https://www.youtube.com/@blitzphd
+-----------------------------
+WEBSITE
+https://blitz.phd
+-----------------------------
+SUPPORT STREAM:
+https://cash.app/$blitzphd
+https://buymeacoffee.com/drblitzphd
+-----------------------------
+SOCIAL MEDIA:
+TikTok: https://www.tiktok.com/@blitzphd
+Instagram: https://www.instagram.com/blitzphd/
+Discord: https://discord.com/invite/cj5ZFU6Afx
+Linktree: https://linktr.ee/drblitzphd
+
+SONG CREDIT:
+Lyrics by: GretchenZ 
+Produced by: DJ ARPY
+Musicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.</description>
+      <itunes:summary>It kinda came out of left field, didn't it? Recorded 11/27/2026.
+
+-----------------------------
+
+MAIN CHANNEL
+https://www.youtube.com/@blitzphd
+-----------------------------
+WEBSITE
+https://blitz.phd
+-----------------------------
+SUPPORT STREAM:
+https://cash.app/$blitzphd
+https://buymeacoffee.com/drblitzphd
+-----------------------------
+SOCIAL MEDIA:
+TikTok: https://www.tiktok.com/@blitzphd
+Instagram: https://www.instagram.com/blitzphd/
+Discord: https://discord.com/invite/cj5ZFU6Afx
+Linktree: https://linktr.ee/drblitzphd
+
+SONG CREDIT:
+Lyrics by: GretchenZ 
+Produced by: DJ ARPY
+Musicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 14:00:08 +0000</pubDate>
+      <guid isPermaLink="false">yt-PWxe_skFP40</guid>
+      <link>https://www.youtube.com/watch?v=PWxe_skFP40</link>
+      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/PWxe_skFP40.mp3" length="4830777" type="audio/mpeg"/>
+      <itunes:duration>00:15:15</itunes:duration>
+      <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/PWxe_skFP40.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Flat earther picks a fight with my PHONE</title>
       <description>He refused to look at evidence that was literally staring him in the face. Recorded 11/23/2026.
@@ -325,19 +384,6 @@ Musicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.</itunes:summa
       <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/sdqQnvxnl20.mp3" length="9148523" type="audio/mpeg"/>
       <itunes:duration>00:29:42</itunes:duration>
       <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/sdqQnvxnl20.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Creationist defends Noah’s flood until I ask about KOALAS</title>
-      <description>I asked what the koalas ate on the way to Australia and he suggested a bridge. Recorded 11/12/2026.</description>
-      <itunes:summary>I asked what the koalas ate on the way to Australia and he suggested a bridge. Recorded 11/12/2026.</itunes:summary>
-      <pubDate>Sat, 28 Nov 2026 14:00:19 +0000</pubDate>
-      <guid isPermaLink="false">yt-eCsLuDIV9pY</guid>
-      <link>https://www.youtube.com/watch?v=eCsLuDIV9pY</link>
-      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/eCsLuDIV9pY.mp3" length="16209389" type="audio/mpeg"/>
-      <itunes:duration>00:50:51</itunes:duration>
-      <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dr-blitz-debunks/eCsLuDIV9pY.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

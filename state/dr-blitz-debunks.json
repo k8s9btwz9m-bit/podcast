@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "PWxe_skFP40",
+      "title": "Theist thinks atheism opens the door to WARP DRIVE",
+      "published": "2026-12-09T14:00:08+00:00",
+      "description": "It kinda came out of left field, didn't it? Recorded 11/27/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
+      "file": "PWxe_skFP40.mp3",
+      "image": "PWxe_skFP40.jpg",
+      "chapters": 0,
+      "tagliati_s": 0,
+      "duration": 915
+    },
+    {
       "id": "ZvVplL9p1Qk",
       "title": "Flat earther picks a fight with my PHONE",
       "published": "2026-12-08T14:00:17+00:00",
@@ -65,17 +76,6 @@
       "chapters": 0,
       "tagliati_s": 0,
       "duration": 1782
-    },
-    {
-      "id": "eCsLuDIV9pY",
-      "title": "Creationist defends Noah’s flood until I ask about KOALAS",
-      "published": "2026-11-28T14:00:19+00:00",
-      "description": "I asked what the koalas ate on the way to Australia and he suggested a bridge. Recorded 11/12/2026.",
-      "file": "eCsLuDIV9pY.mp3",
-      "image": "eCsLuDIV9pY.jpg",
-      "chapters": 0,
-      "tagliati_s": 0,
-      "duration": 3051
     }
   ],
   "skipped": [
@@ -98,6 +98,7 @@
     "PiI69miRA8M",
     "PxE8Sa-qREc",
     "Q9FjppX-DAs",
+    "Qc7rx9RT0X0",
     "Tx_cm47YmnU",
     "UjY7O-MCaNU",
     "VH_82FJVdMQ",
@@ -202,6 +203,7 @@
     "dMF0gMAHJZ0",
     "e85Tiq9JBfw",
     "eAPFFPR3F9M",
+    "eCsLuDIV9pY",
     "fQfH5U2G4bQ",
     "fWW42cMAOdA",
     "fZS46dIIMo0",
@@ -312,6 +314,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-08T19:00:12.162558+00:00"
+    },
+    "Qc7rx9RT0X0": {
+      "title": "PSEUDOSCIENCE vs. SCIENCE - Debate Dr. Blitz [12/9/2026] [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-09T19:00:11.747545+00:00"
     }
   },
   "falliti": {}

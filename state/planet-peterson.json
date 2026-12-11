@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "pRjwzir0XYI",
+      "title": "Guest Cannot Answer One Question",
+      "published": "2026-12-10T19:00:10+00:00",
+      "description": "My websites\nhttps://www.planetpetersonscience.com/\nhttps://www.ericpetersonbooks.com/\n-------------------------------------------------------------------\nPATREON (comes with ad-free videos and free stuff)\nhttps://patreon.com/planetpeterson\n-------------------------------------------------------------------\nBOOKS, MERCH, AND MORE\nhttps://planetpeterson.myshopify.com/\nhttps://www.ericpetersonbooks.com/\nhttps://www.paypal.com/paypalme/planetpeterson\nhttps://account.venmo.com/u/Eric-Peterson-532\n -------------------------------------------------------------------\nSOCIAL MEDIA\nhttps://discord.gg/qyA6CVGFNz\nhttps://www.instagram.com/planetpeterson/\nhttps://www.tiktok.com/@planet_peterson\nhttps://x.com/PetersonPlanet\n -------------------------------------------------------------------\nWant to send me something? \nPO Box 212 Visalia CA, 93279 (if using FedEx or UPS send to 111 W Acequia Ave, 212 Visalia CA, 93291)\nIMPORTANT: If you send me something, please email me at planetpetersonscience@gmail.com (I don't check my PO Box often)",
+      "file": "pRjwzir0XYI.mp3",
+      "image": "pRjwzir0XYI.jpg",
+      "chapters": 1,
+      "tagliati_s": 0,
+      "duration": 650
+    },
+    {
       "id": "BSPNsoUSQtQ",
       "title": "Top 5 Dumbest Guest of All Time",
       "published": "2026-12-09T19:00:14+00:00",
@@ -65,17 +76,6 @@
       "chapters": 1,
       "tagliati_s": 0,
       "duration": 693
-    },
-    {
-      "id": "_g_g8xqDgFQ",
-      "title": "That's NOT What Faith Is",
-      "published": "2026-12-03T20:15:07+00:00",
-      "description": "My websites\nhttps://www.planetpetersonscience.com/\nhttps://www.ericpetersonbooks.com/\n-------------------------------------------------------------------\nPATREON (comes with ad-free videos and free stuff)\nhttps://patreon.com/planetpeterson\n-------------------------------------------------------------------\nBOOKS, MERCH, AND MORE\nhttps://planetpeterson.myshopify.com/\nhttps://www.ericpetersonbooks.com/\nhttps://www.paypal.com/paypalme/planetpeterson\nhttps://account.venmo.com/u/Eric-Peterson-532\n -------------------------------------------------------------------\nSOCIAL MEDIA\nhttps://discord.gg/qyA6CVGFNz\nhttps://www.instagram.com/planetpeterson/\nhttps://www.tiktok.com/@planet_peterson\nhttps://x.com/PetersonPlanet\n -------------------------------------------------------------------\nWant to send me something? \nPO Box 212 Visalia CA, 93279 (if using FedEx or UPS send to 111 W Acequia Ave, 212 Visalia CA, 93291)\nIMPORTANT: If you send me something, please email me at planetpetersonscience@gmail.com (I don't check my PO Box often)",
-      "file": "_g_g8xqDgFQ.mp3",
-      "image": "_g_g8xqDgFQ.jpg",
-      "chapters": 1,
-      "tagliati_s": 0,
-      "duration": 639
     }
   ],
   "skipped": [
@@ -167,6 +167,7 @@
     "ZFxxChBzZmQ",
     "Zfjgr2HT5as",
     "Zpd66yGxLVI",
+    "_g_g8xqDgFQ",
     "_szVtisiSEo",
     "bGrb_U3uQvs",
     "bb7irrZglf8",

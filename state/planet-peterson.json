@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "k_PdlvOYp34",
+      "title": "Guest Forgot to Crunch the Numbers",
+      "published": "2026-12-15T19:00:02+00:00",
+      "description": "My websites\nhttps://www.planetpetersonscience.com/\nhttps://www.ericpetersonbooks.com/\n-------------------------------------------------------------------\nPATREON (comes with ad-free videos and free stuff)\nhttps://patreon.com/planetpeterson\n-------------------------------------------------------------------\nBOOKS, MERCH, AND MORE\nhttps://planetpeterson.myshopify.com/\nhttps://www.ericpetersonbooks.com/\nhttps://www.paypal.com/paypalme/planetpeterson\nhttps://account.venmo.com/u/Eric-Peterson-532\n -------------------------------------------------------------------\nSOCIAL MEDIA\nhttps://discord.gg/qyA6CVGFNz\nhttps://www.instagram.com/planetpeterson/\nhttps://www.tiktok.com/@planet_peterson\nhttps://x.com/PetersonPlanet\n -------------------------------------------------------------------\nWant to send me something? \nPO Box 212 Visalia CA, 93279 (if using FedEx or UPS send to 111 W Acequia Ave, 212 Visalia CA, 93291)\nIMPORTANT: If you send me something, please email me at planetpetersonscience@gmail.com (I don't check my PO Box often)",
+      "file": "k_PdlvOYp34.mp3",
+      "image": "k_PdlvOYp34.jpg",
+      "chapters": 0,
+      "tagliati_s": 0,
+      "duration": 1206
+    },
+    {
       "id": "pOa-_qR2qRo",
       "title": "Poop, Therefore, God",
       "published": "2026-12-13T19:00:16+00:00",
@@ -65,17 +76,6 @@
       "chapters": 1,
       "tagliati_s": 0,
       "duration": 519
-    },
-    {
-      "id": "G_ge5zsah70",
-      "title": "Christian Claims Scripture Plays Second Fiddle",
-      "published": "2026-12-05T19:15:17+00:00",
-      "description": "My websites\nhttps://www.planetpetersonscience.com/\nhttps://www.ericpetersonbooks.com/\n-------------------------------------------------------------------\nPATREON (comes with ad-free videos and free stuff)\nhttps://patreon.com/planetpeterson\n-------------------------------------------------------------------\nBOOKS, MERCH, AND MORE\nhttps://planetpeterson.myshopify.com/\nhttps://www.ericpetersonbooks.com/\nhttps://www.paypal.com/paypalme/planetpeterson\nhttps://account.venmo.com/u/Eric-Peterson-532\n -------------------------------------------------------------------\nSOCIAL MEDIA\nhttps://discord.gg/qyA6CVGFNz\nhttps://www.instagram.com/planetpeterson/\nhttps://www.tiktok.com/@planet_peterson\nhttps://x.com/PetersonPlanet\n -------------------------------------------------------------------\nWant to send me something? \nPO Box 212 Visalia CA, 93279 (if using FedEx or UPS send to 111 W Acequia Ave, 212 Visalia CA, 93291)\nIMPORTANT: If you send me something, please email me at planetpetersonscience@gmail.com (I don't check my PO Box often)",
-      "file": "G_ge5zsah70.mp3",
-      "image": "G_ge5zsah70.jpg",
-      "chapters": 0,
-      "tagliati_s": 1,
-      "duration": 606
     }
   ],
   "skipped": [
@@ -122,6 +122,7 @@
     "Ew8LwWNGw1s",
     "F0_TFhXMTJQ",
     "GZGRrI62yOo",
+    "G_ge5zsah70",
     "GlJSojOwohg",
     "GxNiDWX0Gm4",
     "HOkZLkFc6Js",

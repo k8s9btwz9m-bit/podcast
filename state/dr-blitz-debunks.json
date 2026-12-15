@@ -129,7 +129,8 @@
     "vWsp5AGdSeU",
     "vs7jOFwRRRM",
     "xrvQudLks9A",
-    "yvA9yBdfERg"
+    "yvA9yBdfERg",
+    "z-TmQ67KcAw"
   ],
   "purged": [
     "-FWFon8r-S0",
@@ -328,6 +329,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-14T19:00:10.904412+00:00"
+    },
+    "z-TmQ67KcAw": {
+      "title": "YOU vs. PHYSICS - Ask a Physicist with Dr. Blitz [12/15/2026] [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-15T19:06:41.718656+00:00"
     }
   },
   "falliti": {}

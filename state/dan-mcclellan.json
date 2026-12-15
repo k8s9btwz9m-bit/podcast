@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "AeJoVST5XnA",
+      "title": "#maklelan3598 Joseph & Mary were originally from Bethlehem",
+      "published": "2026-12-15T16:38:59+00:00",
+      "description": "",
+      "file": "AeJoVST5XnA.mp3",
+      "image": "AeJoVST5XnA.jpg",
+      "chapters": 0,
+      "tagliati_s": 0,
+      "duration": 164
+    },
+    {
       "id": "4QndZmjYBGw",
       "title": "James Talarico is right about baby Jesus & ICE",
       "published": "2026-12-14T17:54:47+00:00",
@@ -65,17 +76,6 @@
       "chapters": 0,
       "tagliati_s": 1,
       "duration": 128
-    },
-    {
-      "id": "y5IzcucdAt0",
-      "title": "That’s just your interpretation!",
-      "published": "2026-12-11T16:40:33+00:00",
-      "description": "#maklelan3590 @MelissaDougherty \n\nMy Socials\nTikTok: https://www.tiktok.com/@maklelan\nInstagram: https://www.instagram.com/maklelan\nThreads: https://www.threads.com/@maklelan\nFacebook: https://www.facebook.com/daniel.o.mcclellan\nX: https://x.com/maklelan\nBlueSky: https://bsky.app/profile/maklelan.bsky.social\n\nMy Resources & Scholarship\nLinktree: https://linktr.ee/maklelan\n\nDECONSTRUCTiCON\nhttps://deconstructicon.com/\n\nMy Books\nYHWH’s Divine Images: https://www.sbl-site.org/wp-content/uploads/2024/11/9781628374407.pdf\nThe Bible Says So: https://us.macmillan.com/books/9781250347466/thebiblesaysso/\nMormonism in Five Minutes: https://www.equinoxpub.com/projects/mormonism-in-five-minutes\nThe Meanings and End(s) of Monotheism: https://cart.sbl-site.org/books/140377P\n\nMy Podcast\nWebsite: https://www.dataoverdogmapod.com\nYouTube: https://www.youtube.com/@dataoverdogma\nApple: https://podcasts.apple.com/us/podcast/data-over-dogma/id1681418502\nSpotify: https://open.spotify.com/show/1KKyNZlSapgVppDT2jrCBl\n\nMy Classes\nIntro to Biblical Hebrew, Part 1: https://www.maklelan.org/offers/t5nsQGZU/checkout\nHomosexuality and the Bible: https://www.maklelan.org/resource_redirect/offers/xRGVhRjR\nYHWH & El: https://www.maklelan.org/resource_redirect/offers/hW7cy3Dk\nThe Israelite Goddess Asherah: https://www.maklelan.org/resource_redirect/offers/nofUb32s\nSatan and the Bible: https://www.maklelan.org/resource_redirect/offers/8EFo9Z73\nHow Did We Get the Biblical Canon: \nhttps://www.maklelan.org/resource_redirect/offers/MGFouo2q\nThe Divine Council: https://www.maklelan.org/resource_redirect/offers/rFyrnwd4\nThe Book of Revelation: https://www.maklelan.org/resource_redirect/offers/6KZzwJD9\nIs Jesus God?: https://www.maklelan.org/resource_redirect/offers/dPf52ze3\n\nMy Apparel & Other Merch\nAmaze: https://app.amazecommerce.com/shop/data-over-dogma\nBonfire: https://www.bonfire.com/store/data-over-dogma/\n\nTo Support My Work\nPatreon: https://www.patreon.com/maklelan",
-      "file": "y5IzcucdAt0.mp3",
-      "image": "y5IzcucdAt0.jpg",
-      "chapters": 0,
-      "tagliati_s": 0,
-      "duration": 2297
     }
   ],
   "skipped": [
@@ -283,6 +283,7 @@
     "xnf761TzUa0",
     "y0ktGzSdXTo",
     "y4D6uFstAXQ",
+    "y5IzcucdAt0",
     "yUdOwcOjTP8",
     "yb5FKy-d_GY",
     "z8sDNyiA8vU",
@@ -334,5 +335,12 @@
       "date": "2026-12-08T19:01:15.373381+00:00"
     }
   },
-  "falliti": {}
+  "falliti": {
+    "nT5D3mixMIw": {
+      "title": "Why your Bible deleted this verse",
+      "reason": "ERROR: unable to download video data: HTTP Error 403: Forbidden",
+      "tentativi": 1,
+      "date": "2026-12-15T19:07:42.173411+00:00"
+    }
+  }
 }

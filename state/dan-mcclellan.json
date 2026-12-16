@@ -256,6 +256,7 @@
     "n5cdNDga2Bg",
     "nA_2y2Kq7IU",
     "nBvS8OX4zBo",
+    "nT5D3mixMIw",
     "nZAwerxPDTg",
     "nhf7ZZqrrOU",
     "ny2fhvJGjiU",
@@ -335,12 +336,5 @@
       "date": "2026-12-08T19:01:15.373381+00:00"
     }
   },
-  "falliti": {
-    "nT5D3mixMIw": {
-      "title": "Why your Bible deleted this verse",
-      "reason": "ERROR: unable to download video data: HTTP Error 403: Forbidden",
-      "tentativi": 1,
-      "date": "2026-12-15T19:07:42.173411+00:00"
-    }
-  }
+  "falliti": {}
 }

@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "nutOtAONwns",
+      "title": "#maklelan3600 We have no idea when Jesus was born",
+      "published": "2026-12-16T18:31:23+00:00",
+      "description": "",
+      "file": "nutOtAONwns.mp3",
+      "image": "nutOtAONwns.jpg",
+      "chapters": 0,
+      "tagliati_s": 0,
+      "duration": 156
+    },
+    {
       "id": "AeJoVST5XnA",
       "title": "#maklelan3598 Joseph & Mary were originally from Bethlehem",
       "published": "2026-12-15T16:38:59+00:00",
@@ -65,17 +76,6 @@
       "chapters": 0,
       "tagliati_s": 1,
       "duration": 127
-    },
-    {
-      "id": "kygpLFSmo6g",
-      "title": "#maklelan3591 Did Elizabeth sing the Magnificat?",
-      "published": "2026-12-11T18:00:35+00:00",
-      "description": "",
-      "file": "kygpLFSmo6g.mp3",
-      "image": "kygpLFSmo6g.jpg",
-      "chapters": 0,
-      "tagliati_s": 1,
-      "duration": 128
     }
   ],
   "skipped": [
@@ -248,6 +248,7 @@
     "kfaeHPSkMHY",
     "kkUF8mBvRbc",
     "klYRIRuA2ZU",
+    "kygpLFSmo6g",
     "l-2h273d-Ak",
     "m6FfWezwUh0",
     "mdgMX5y3Mkw",
@@ -336,5 +337,12 @@
       "date": "2026-12-08T19:01:15.373381+00:00"
     }
   },
-  "falliti": {}
+  "falliti": {
+    "hb_1q-KSahg": {
+      "title": "Finding the Trinity where it isn't",
+      "reason": "ERROR: unable to download video data: HTTP Error 403: Forbidden",
+      "tentativi": 1,
+      "date": "2026-12-16T19:08:39.277941+00:00"
+    }
+  }
 }

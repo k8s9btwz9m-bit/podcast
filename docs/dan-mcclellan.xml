@@ -7,7 +7,7 @@
     <description>Audio dei video del canale YouTube Dan McClellan.</description>
     <link>https://www.youtube.com/channel/UCAAJCQ0FCqRmAEv95SyTfNg</link>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:00:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:08:39 +0000</lastBuildDate>
     <atom:link href="https://k8s9btwz9m-bit.github.io/podcast/dan-mcclellan.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://k8s9btwz9m-bit.github.io/podcast/cover-dan-mcclellan.jpg</url>
@@ -20,6 +20,19 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>#maklelan3600 We have no idea when Jesus was born</title>
+      <description></description>
+      <itunes:summary></itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 18:31:23 +0000</pubDate>
+      <guid isPermaLink="false">yt-nutOtAONwns</guid>
+      <link>https://www.youtube.com/watch?v=nutOtAONwns</link>
+      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dan-mcclellan/nutOtAONwns.mp3" length="893809" type="audio/mpeg"/>
+      <itunes:duration>00:02:36</itunes:duration>
+      <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dan-mcclellan/nutOtAONwns.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>#maklelan3598 Joseph &amp; Mary were originally from Bethlehem</title>
       <description></description>
@@ -491,19 +504,6 @@ Patreon: https://www.patreon.com/maklelan</itunes:summary>
       <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dan-mcclellan/zFtFHjm9I-A.mp3" length="736758" type="audio/mpeg"/>
       <itunes:duration>00:02:07</itunes:duration>
       <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dan-mcclellan/zFtFHjm9I-A.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>#maklelan3591 Did Elizabeth sing the Magnificat?</title>
-      <description></description>
-      <itunes:summary></itunes:summary>
-      <pubDate>Fri, 11 Dec 2026 18:00:35 +0000</pubDate>
-      <guid isPermaLink="false">yt-kygpLFSmo6g</guid>
-      <link>https://www.youtube.com/watch?v=kygpLFSmo6g</link>
-      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/dan-mcclellan/kygpLFSmo6g.mp3" length="791029" type="audio/mpeg"/>
-      <itunes:duration>00:02:08</itunes:duration>
-      <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/dan-mcclellan/kygpLFSmo6g.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

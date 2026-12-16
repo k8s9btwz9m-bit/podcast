@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "FYonh-5qQOo",
+      "title": "Flat earther debunks Einstein before learning what relativity is",
+      "published": "2026-12-16T14:00:04+00:00",
+      "description": "I know this went on for a while. But hopefully you enjoyed! Recorded 11/30/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
+      "file": "FYonh-5qQOo.mp3",
+      "image": "FYonh-5qQOo.jpg",
+      "chapters": 0,
+      "tagliati_s": 1,
+      "duration": 7134
+    },
+    {
       "id": "czIh3Jpei7o",
       "title": "Atheist DEMOLISHES idealist idiot with a single dot",
       "published": "2026-12-10T14:00:33+00:00",
@@ -65,17 +76,6 @@
       "chapters": 0,
       "tagliati_s": 1,
       "duration": 126
-    },
-    {
-      "id": "AXS8keEfvio",
-      "title": "BRAINLET theist gets DEMOLISHED by atheism",
-      "published": "2026-11-30T14:00:14+00:00",
-      "description": "Rasputin was super mega good faith and I'd love to have him on again. Recorded 11/19/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
-      "file": "AXS8keEfvio.mp3",
-      "image": "AXS8keEfvio.jpg",
-      "chapters": 0,
-      "tagliati_s": 0,
-      "duration": 1865
     }
   ],
   "skipped": [
@@ -125,6 +125,7 @@
     "sm1yczkWDzU",
     "soHlfQ6SQaY",
     "syzQqU3YM3c",
+    "tC_JAcE6Fko",
     "tkLdalaud8U",
     "vWsp5AGdSeU",
     "vs7jOFwRRRM",
@@ -149,6 +150,7 @@
     "9SI46RYIRps",
     "9ouaoe-9VCQ",
     "ANljLXm2fmM",
+    "AXS8keEfvio",
     "BmTkvaU7msY",
     "BqK37WWdQVM",
     "CHiSOB_du88",
@@ -335,6 +337,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-15T19:06:41.718656+00:00"
+    },
+    "tC_JAcE6Fko": {
+      "title": "YOU vs. PHYSICS - Ask a Physicist with Dr. Blitz [12/16/2026] [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-16T19:00:14.024049+00:00"
     }
   },
   "falliti": {}

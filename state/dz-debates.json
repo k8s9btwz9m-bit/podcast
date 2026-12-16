@@ -80,6 +80,7 @@
   ],
   "skipped": [
     "1jNnT_VWQBs",
+    "5Mp7Y3Qd9iw",
     "7WHxtlyv7pk",
     "D-258im1zb8",
     "J3QiH5Ap5Uc",
@@ -212,6 +213,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-12T19:01:01.181025+00:00"
+    },
+    "5Mp7Y3Qd9iw": {
+      "title": "LIVE DEBATE [Your God is Imaginary]  12-13-2026 [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-16T19:08:41.758061+00:00"
     }
   },
   "falliti": {}

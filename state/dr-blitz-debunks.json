@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "ImWGDx8oLS0",
+      "title": "Moon landing denier forgets which LANGUAGE his conspiracy is in",
+      "published": "2026-12-17T14:00:03+00:00",
+      "description": "We went all over the place, but him not knowing his own conspiracy theories really takes the cake. Recorded 11/30/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
+      "file": "ImWGDx8oLS0.mp3",
+      "image": "ImWGDx8oLS0.jpg",
+      "chapters": 0,
+      "tagliati_s": 0,
+      "duration": 4251
+    },
+    {
       "id": "FYonh-5qQOo",
       "title": "Flat earther debunks Einstein before learning what relativity is",
       "published": "2026-12-16T14:00:04+00:00",
@@ -65,17 +76,6 @@
       "chapters": 0,
       "tagliati_s": 0,
       "duration": 1818
-    },
-    {
-      "id": "PKOtXrF15uk",
-      "title": "Conspiracy theories debunked in 2 minutes",
-      "published": "2026-12-04T17:00:21+00:00",
-      "description": "Why would you believe these things when you can believe true *and* cool things at the same time? #flatearth #conspiracy #physics #debunked",
-      "file": "PKOtXrF15uk.mp3",
-      "image": "PKOtXrF15uk.jpg",
-      "chapters": 0,
-      "tagliati_s": 1,
-      "duration": 126
     }
   ],
   "skipped": [
@@ -99,6 +99,7 @@
     "PxE8Sa-qREc",
     "Q9FjppX-DAs",
     "Qc7rx9RT0X0",
+    "R6j-4kODySk",
     "Tx_cm47YmnU",
     "UjY7O-MCaNU",
     "VH_82FJVdMQ",
@@ -177,6 +178,7 @@
     "P6e-hxj2o8E",
     "P7xyDggFXnI",
     "P8qyY8RluZI",
+    "PKOtXrF15uk",
     "PNVuZL3JReA",
     "POS9FdPYQ5Q",
     "Pkg-wQRg03U",
@@ -343,6 +345,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-16T19:00:14.024049+00:00"
+    },
+    "R6j-4kODySk": {
+      "title": "PSEUDOSCIENCE vs. SCIENCE - Debate Dr. Blitz [12/17/2026] [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-17T19:00:11.428708+00:00"
     }
   },
   "falliti": {}

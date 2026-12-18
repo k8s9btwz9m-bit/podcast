@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "QVy5QwYBHd4",
+      "title": "Conspiracy theorist defeated by the SECOND Google result",
+      "published": "2026-12-18T14:00:39+00:00",
+      "description": "Rafael definitely doesn't believe these things. Right? Recorded 11/30/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
+      "file": "QVy5QwYBHd4.mp3",
+      "image": "QVy5QwYBHd4.jpg",
+      "chapters": 0,
+      "tagliati_s": 1,
+      "duration": 2853
+    },
+    {
       "id": "ImWGDx8oLS0",
       "title": "Moon landing denier forgets which LANGUAGE his conspiracy is in",
       "published": "2026-12-17T14:00:03+00:00",
@@ -65,17 +76,6 @@
       "chapters": 0,
       "tagliati_s": 0,
       "duration": 2522
-    },
-    {
-      "id": "HgGQDf_KDfY",
-      "title": "Flat earther has NO IDEA what evidence he’d accept",
-      "published": "2026-12-06T14:00:16+00:00",
-      "description": "He's pretty insufferable, isn't he? Recorded 11/23/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
-      "file": "HgGQDf_KDfY.mp3",
-      "image": "HgGQDf_KDfY.jpg",
-      "chapters": 0,
-      "tagliati_s": 0,
-      "duration": 1818
     }
   ],
   "skipped": [
@@ -119,6 +119,7 @@
     "iGA9n04mzjQ",
     "jYMOsP2WBy4",
     "jeqiOOF1T4A",
+    "kOqRnLREo5c",
     "n0G1E-6XCb8",
     "nXNLC2krkfU",
     "pxEG3l8yNtg",
@@ -162,6 +163,7 @@
     "GOUAuj9ujLs",
     "GW4z90ChfKg",
     "GYL0tZE4X4E",
+    "HgGQDf_KDfY",
     "Hs7cjxGtA04",
     "IZF5KoYe2po",
     "Ixi6Y4_ZFdI",
@@ -351,6 +353,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-17T19:00:11.428708+00:00"
+    },
+    "kOqRnLREo5c": {
+      "title": "GOD vs. PHYSICIST - Debate Dr. Blitz [12/18/2026] [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-18T19:00:10.676130+00:00"
     }
   },
   "falliti": {}

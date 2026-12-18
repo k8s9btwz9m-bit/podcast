@@ -339,5 +339,12 @@
       "date": "2026-12-08T19:01:15.373381+00:00"
     }
   },
-  "falliti": {}
+  "falliti": {
+    "MXDr0_qKEuE": {
+      "title": "Fact checking Shroud of Turin claims on Diary of a CEO",
+      "reason": "ERROR: unable to download video data: HTTP Error 403: Forbidden",
+      "tentativi": 1,
+      "date": "2026-12-18T19:03:14.108412+00:00"
+    }
+  }
 }

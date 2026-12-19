@@ -80,6 +80,7 @@
   ],
   "skipped": [
     "1jNnT_VWQBs",
+    "1q4AWQNtMbg",
     "5Mp7Y3Qd9iw",
     "7WHxtlyv7pk",
     "D-258im1zb8",
@@ -227,6 +228,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-17T19:07:19.079879+00:00"
+    },
+    "1q4AWQNtMbg": {
+      "title": "LIVE DEBATE [Baby Jesus was a false Messiah!]  12-18-2026 [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-19T19:00:16.559154+00:00"
     }
   },
   "falliti": {}

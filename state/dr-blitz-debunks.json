@@ -137,6 +137,7 @@
   ],
   "purged": [
     "-FWFon8r-S0",
+    "0K6esmzZFaI",
     "0V6iqb0mONc",
     "0pUNe1ooM6s",
     "1BffPVQSutI",
@@ -361,12 +362,5 @@
       "date": "2026-12-18T19:00:10.676130+00:00"
     }
   },
-  "falliti": {
-    "0K6esmzZFaI": {
-      "title": "Christian claims Mark wrote about himself... so I CHECKED",
-      "reason": "ERROR: unable to download video data: HTTP Error 403: Forbidden",
-      "tentativi": 1,
-      "date": "2026-12-19T19:00:13.853010+00:00"
-    }
-  }
+  "falliti": {}
 }

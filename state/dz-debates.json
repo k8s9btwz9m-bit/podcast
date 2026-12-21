@@ -86,6 +86,7 @@
     "D-258im1zb8",
     "J3QiH5Ap5Uc",
     "J756cDcnhCY",
+    "Jfp6wyNPHcw",
     "LdHmnWx_6OU",
     "NycIWrQLWwY",
     "PeJ1NU7CCHg",
@@ -234,6 +235,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-19T19:00:16.559154+00:00"
+    },
+    "Jfp6wyNPHcw": {
+      "title": "LIVE Q&A [With @DrKippDavis ]  12-20-2026 [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-21T12:39:29.768306+00:00"
     }
   },
   "falliti": {}

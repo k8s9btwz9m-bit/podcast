@@ -32,6 +32,17 @@
       "chapters": 7,
       "tagliati_s": 0,
       "duration": 3245
+    },
+    {
+      "id": "APYT_4-VU-w",
+      "title": "Christian Can't Handle the Consequences of his Book...",
+      "published": "2026-12-09T00:06:49+00:00",
+      "description": "I talked to Dylan, a 24-year-old Christian who opened by arguing that unbelief is illogical and therefore God exists. \n\nTimestamps:\n00:00 - Sin is illogical, therefore God?\n07:30 - Socrates, sources, and ChatGPT\n12:30 - Psalm 22, Isaiah, and Israel\n18:40 - Should Christians still get circumcised?\n26:10 - Ezekiel 44: heart AND flesh\n33:20 - Genesis 17\n39:40 - Matthew 5: not one stroke\n44:40 - \"Moses was right.\" Congrats.\n\nJoin the conversation: Did Paul overrule Jesus on the law? Is \"you're being legalistic\" an answer to a law? And what could Genesis 17 possibly mean? Let me know your thoughts in the comments!\n\nIf you enjoy philosophy, ethics, and theology, make sure to subscribe and hit the notification bell.\n\nJoin my Community on Discord: https://discord.gg/allegedlyian\n^^ Saturday Reading Group! We're currently covering \"On Virtue Ethics\" by Rosalind Hursthouse.\n\n#Atheism #Debate #Christianity #Bible #Logic #AllegedlyIan #Philosophy #Theism\nhttps://linktr.ee/allegedly.ian",
+      "file": "APYT_4-VU-w.mp3",
+      "image": "APYT_4-VU-w.jpg",
+      "chapters": 8,
+      "tagliati_s": 0,
+      "duration": 3053
     }
   ],
   "skipped_info": {
@@ -52,6 +63,18 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-21T12:42:56.831767+00:00"
+    },
+    "ilZ-gGbRV20": {
+      "title": "God Isn't Real! Unless... Come debate! [12/8/2026]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-21T19:04:24.045334+00:00"
+    },
+    "FROeDJnSiiQ": {
+      "title": "God Isn't Real! Unless... Come debate! [12/3/2026]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-21T19:06:48.029528+00:00"
     }
   },
   "falliti": {
@@ -59,13 +82,15 @@
       "title": "God Isn't Real! Unless... Come debate! [12/19/2026]",
       "reason": "non ancora disponibile (diretta o première programmata)",
       "tentativi": 0,
-      "date": "2026-12-21T12:40:19.903731+00:00"
+      "date": "2026-12-21T19:04:19.716013+00:00"
     }
   },
   "skipped": [
     "2jtaI-3grz4",
     "6aRULuBP_nk",
-    "TernteTM5L8"
+    "FROeDJnSiiQ",
+    "TernteTM5L8",
+    "ilZ-gGbRV20"
   ],
   "purged": []
 }

@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "CoSlIuPbWHo",
+      "title": "Demon believer says REAL DEMONS have anime powers",
+      "published": "2026-12-21T14:00:37+00:00",
+      "description": "Apparently demons can level up like anime characters. Naturally, I need to know whether they could beat Joseph Joestar. Recorded 12/4/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
+      "file": "CoSlIuPbWHo.mp3",
+      "image": "CoSlIuPbWHo.jpg",
+      "chapters": 9,
+      "tagliati_s": 0,
+      "duration": 3153
+    },
+    {
       "id": "KAcYaJVOSz0",
       "title": "Theist says an eternal universe is IMPOSSIBLE, so I ask one question",
       "published": "2026-12-20T14:00:01+00:00",
@@ -65,17 +76,6 @@
       "chapters": 0,
       "tagliati_s": 0,
       "duration": 915
-    },
-    {
-      "id": "ZvVplL9p1Qk",
-      "title": "Flat earther picks a fight with my PHONE",
-      "published": "2026-12-08T14:00:17+00:00",
-      "description": "He refused to look at evidence that was literally staring him in the face. Recorded 11/23/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
-      "file": "ZvVplL9p1Qk.mp3",
-      "image": "ZvVplL9p1Qk.jpg",
-      "chapters": 0,
-      "tagliati_s": 1,
-      "duration": 1397
     }
   ],
   "skipped": [
@@ -100,6 +100,7 @@
     "Q9FjppX-DAs",
     "Qc7rx9RT0X0",
     "R6j-4kODySk",
+    "ThvbWR7hDPE",
     "Tx_cm47YmnU",
     "UjY7O-MCaNU",
     "VH_82FJVdMQ",
@@ -203,6 +204,7 @@
     "XxzntyUEkRs",
     "YnGDJ_cW3pM",
     "ZbOtelx-M7Q",
+    "ZvVplL9p1Qk",
     "aE6D_Mr13og",
     "aXAJRkUkXTo",
     "atFEvhQ7LVI",
@@ -361,6 +363,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-18T19:00:10.676130+00:00"
+    },
+    "ThvbWR7hDPE": {
+      "title": "PSEUDOSCIENCE vs. SCIENCE - Debate Dr. Blitz [12/21/2026] [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-21T19:00:17.851394+00:00"
     }
   },
   "falliti": {}

@@ -58,6 +58,14 @@
       "category": "Science",
       "cover": "https://k8s9btwz9m-bit.github.io/podcast/cover-podcast.jpg",
       "max_episodes": 50
+    },
+    {
+      "id": "UCOzmuM47VdmZzJIZbCyib3Q",
+      "slug": "allegedly-ian",
+      "title": "Allegedly Ian",
+      "description": "Audio dei video del canale YouTube Allegedly Ian.",
+      "category": "Science",
+      "cover": "https://k8s9btwz9m-bit.github.io/podcast/cover-allegedly-ian.jpg"
     }
   ],
   "min_duration_minutes": 2,

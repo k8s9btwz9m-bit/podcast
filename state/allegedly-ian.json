@@ -43,6 +43,39 @@
       "chapters": 8,
       "tagliati_s": 0,
       "duration": 3053
+    },
+    {
+      "id": "3RBuO7D36X0",
+      "title": "Inane Evangelist Completely Melts Down!",
+      "duration": 6075,
+      "published": "",
+      "description": "",
+      "file": "3RBuO7D36X0.mp3",
+      "image": "3RBuO7D36X0.jpg",
+      "chapters": 8,
+      "tagliati_s": 1
+    },
+    {
+      "id": "hmJu87F8kiE",
+      "title": "Hothead Short Circuits Over Free Will!",
+      "duration": 1810,
+      "published": "",
+      "description": "",
+      "file": "hmJu87F8kiE.mp3",
+      "image": "hmJu87F8kiE.jpg",
+      "chapters": 5,
+      "tagliati_s": 1
+    },
+    {
+      "id": "zzX-Nt5FsD0",
+      "title": "Christian Admits He's Clueless, But Insists He's Right!",
+      "duration": 2386,
+      "published": "",
+      "description": "",
+      "file": "zzX-Nt5FsD0.mp3",
+      "image": "zzX-Nt5FsD0.jpg",
+      "chapters": 6,
+      "tagliati_s": 0
     }
   ],
   "skipped_info": {
@@ -92,5 +125,10 @@
     "TernteTM5L8",
     "ilZ-gGbRV20"
   ],
-  "purged": []
+  "purged": [
+    "6NZ5XW9Jhpc",
+    "JcL3udsBjNE",
+    "agJS4U98Jdw",
+    "wUM8pDvcZ2A"
+  ]
 }

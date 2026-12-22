@@ -86,6 +86,7 @@
     "4l7CkmVPp6E",
     "4xYaE557huI",
     "6MANUMx6GRQ",
+    "BXztOXkrb3A",
     "EbKqb0tuaLY",
     "Gpnuc8DzZvE",
     "HsZk0PfQAXA",
@@ -369,6 +370,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-21T19:00:17.851394+00:00"
+    },
+    "BXztOXkrb3A": {
+      "title": "YOU vs. PHYSICS - Ask a Physicist with Dr. Blitz [12/22/2026] [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-22T19:01:36.938459+00:00"
     }
   },
   "falliti": {}

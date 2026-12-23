@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "OC70lszJzFM",
+      "title": "What we get wrong about Luke's Nativity",
+      "published": "2026-12-23T16:50:32+00:00",
+      "description": "#maklelan3607\n\nA portion of a Data Over Dogma episode in which Dan Beecher and I read Luke’s nativity: why no Roman census ever sent people to their ancestral hometowns, how the census of Quirinius in 6 CE clashes with Luke’s own dating to the reign of Herod, why there was no inn, what a manger actually is, why the angels went to a few shepherds, and how little Luke’s story has in common with Matthew’s.\n \nFull episode on YouTube: Episode 87 (December 2, 2024), “The Dans Ruin Christmas”\nhttps://www.youtube.com/watch?v=UNTBSfnu4Rs\nNew Data Over Dogma episodes every week: https://www.youtube.com/@dataoverdogma\n \n0:00 The weird census\n1:03 The “return to their hearth” papyrus\n1:58 Bethlehem, the City of David\n2:43 Quirinius and the dating problem\n4:57 No room in the guest room\n5:33 There was no inn\n6:48 What a manger is\n7:13 No, they didn’t swaddle lambs\n8:26 The shepherds\n11:42 Circumcision, Simeon and Anna\n12:33 Back to Nazareth: two different stories\n13:36 Bethlehem never comes up again\n\nMy Socials\nTikTok: https://www.tiktok.com/@maklelan\nInstagram: https://www.instagram.com/maklelan\nThreads: https://www.threads.com/@maklelan\nFacebook: https://www.facebook.com/daniel.o.mcclellan\nX: https://x.com/maklelan\nBlueSky: https://bsky.app/profile/maklelan.bsky.social\n\nMy Resources & Scholarship\nLinktree: https://linktr.ee/maklelan\n\nDECONSTRUCTiCON\nhttps://deconstructicon.com/\n\nMy Books\nYHWH’s Divine Images: https://www.sbl-site.org/wp-content/uploads/2024/11/9781628374407.pdf\nThe Bible Says So: https://us.macmillan.com/books/9781250347466/thebiblesaysso/\nMormonism in Five Minutes: https://www.equinoxpub.com/projects/mormonism-in-five-minutes\nThe Meanings and End(s) of Monotheism: https://cart.sbl-site.org/books/140377P\n\nMy Podcast\nWebsite: https://www.dataoverdogmapod.com\nYouTube: https://www.youtube.com/@dataoverdogma\nApple: https://podcasts.apple.com/us/podcast/data-over-dogma/id1681418502\nSpotify: https://open.spotify.com/show/1KKyNZlSapgVppDT2jrCBl\n\nMy Classes\nIntro to Biblical Hebrew, Part 1: https://www.maklelan.org/offers/t5nsQGZU/checkout\nHomosexuality and the Bible: https://www.maklelan.org/resource_redirect/offers/xRGVhRjR\nYHWH & El: https://www.maklelan.org/resource_redirect/offers/hW7cy3Dk\nThe Israelite Goddess Asherah: https://www.maklelan.org/resource_redirect/offers/nofUb32s\nSatan and the Bible: https://www.maklelan.org/resource_redirect/offers/8EFo9Z73\nHow Did We Get the Biblical Canon: \nhttps://www.maklelan.org/resource_redirect/offers/MGFouo2q\nThe Divine Council: https://www.maklelan.org/resource_redirect/offers/rFyrnwd4\nThe Book of Revelation: https://www.maklelan.org/resource_redirect/offers/6KZzwJD9\nIs Jesus God?: https://www.maklelan.org/resource_redirect/offers/dPf52ze3\n\nMy Apparel & Other Merch\nAmaze: https://app.amazecommerce.com/shop/data-over-dogma\nBonfire: https://www.bonfire.com/store/data-over-dogma/\n\nTo Support My Work\nPatreon: https://www.patreon.com/maklelan",
+      "file": "OC70lszJzFM.mp3",
+      "image": "OC70lszJzFM.jpg",
+      "chapters": 12,
+      "tagliati_s": 1,
+      "duration": 879
+    },
+    {
       "id": "hmqhsg2oZGk",
       "title": "Nobody accepts the Bible completely",
       "published": "2026-12-22T18:28:59+00:00",
@@ -65,17 +76,6 @@
       "chapters": 10,
       "tagliati_s": 0,
       "duration": 917
-    },
-    {
-      "id": "nutOtAONwns",
-      "title": "#maklelan3600 We have no idea when Jesus was born",
-      "published": "2026-12-16T18:31:23+00:00",
-      "description": "",
-      "file": "nutOtAONwns.mp3",
-      "image": "nutOtAONwns.jpg",
-      "chapters": 0,
-      "tagliati_s": 0,
-      "duration": 156
     }
   ],
   "skipped": [
@@ -97,6 +97,7 @@
     "RpLuewIP_Hs",
     "Ta7hqqA1crc",
     "TmNO9A5yHB4",
+    "VkNi1WsN8Us",
     "XO6PSrgY_wE",
     "XRRJ0n__U1w",
     "YchisuoNwbs",
@@ -266,6 +267,7 @@
     "nT5D3mixMIw",
     "nZAwerxPDTg",
     "nhf7ZZqrrOU",
+    "nutOtAONwns",
     "ny2fhvJGjiU",
     "oCX0GV0YctE",
     "oiOuDA0jdqo",
@@ -342,6 +344,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-08T19:01:15.373381+00:00"
+    },
+    "VkNi1WsN8Us": {
+      "title": "There’s a Christmas present waiting at the Sandy, UT, Barnes & Noble!",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-23T19:01:18.895469+00:00"
     }
   },
   "falliti": {}

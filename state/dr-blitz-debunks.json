@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "hXmqCz7uWGs",
+      "title": "MattGPT gets DESTROYED by the number 6",
+      "published": "2026-12-24T14:00:10+00:00",
+      "description": "Apparently, six is true. Recorded 12/7/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
+      "file": "hXmqCz7uWGs.mp3",
+      "image": "hXmqCz7uWGs.jpg",
+      "chapters": 0,
+      "tagliati_s": 0,
+      "duration": 1633
+    },
+    {
       "id": "CoSlIuPbWHo",
       "title": "Demon believer says REAL DEMONS have anime powers",
       "published": "2026-12-21T14:00:37+00:00",
@@ -65,17 +76,6 @@
       "chapters": 0,
       "tagliati_s": 1,
       "duration": 4203
-    },
-    {
-      "id": "PWxe_skFP40",
-      "title": "Theist thinks atheism opens the door to WARP DRIVE",
-      "published": "2026-12-09T14:00:08+00:00",
-      "description": "It kinda came out of left field, didn't it? Recorded 11/27/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
-      "file": "PWxe_skFP40.mp3",
-      "image": "PWxe_skFP40.jpg",
-      "chapters": 0,
-      "tagliati_s": 0,
-      "duration": 915
     }
   ],
   "skipped": [
@@ -135,6 +135,7 @@
     "vWsp5AGdSeU",
     "vs7jOFwRRRM",
     "xrvQudLks9A",
+    "yPwA_VoN250",
     "yvA9yBdfERg",
     "z-TmQ67KcAw"
   ],
@@ -187,6 +188,7 @@
     "PKOtXrF15uk",
     "PNVuZL3JReA",
     "POS9FdPYQ5Q",
+    "PWxe_skFP40",
     "Pkg-wQRg03U",
     "QL764LqPxHQ",
     "QSoAq-cutB8",
@@ -383,6 +385,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-23T19:00:13.249668+00:00"
+    },
+    "yPwA_VoN250": {
+      "title": "GOD vs. PHYSICIST - Debate Dr. Blitz [12/24/2026] [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-24T19:00:13.740888+00:00"
     }
   },
   "falliti": {}

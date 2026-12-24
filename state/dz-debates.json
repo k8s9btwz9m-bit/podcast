@@ -84,6 +84,7 @@
     "5Mp7Y3Qd9iw",
     "7WHxtlyv7pk",
     "D-258im1zb8",
+    "HTtdmEqYhWg",
     "J3QiH5Ap5Uc",
     "J756cDcnhCY",
     "Jfp6wyNPHcw",
@@ -243,6 +244,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-21T12:39:29.768306+00:00"
+    },
+    "HTtdmEqYhWg": {
+      "title": "LIVE DEBATE [Jesus is Santa for Adults]  12/23/2026 [V]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-24T19:02:41.086497+00:00"
     }
   },
   "falliti": {}

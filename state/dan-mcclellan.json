@@ -109,6 +109,7 @@
     "i0oQCXor7cs",
     "ja6Us-RfTYY",
     "jd3JZAEd_-E",
+    "oiYTDnivLKM",
     "sPQMrf_mdUk",
     "tSaNau5JOLQ",
     "toMIEMNPiIA",
@@ -351,6 +352,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-23T19:01:18.895469+00:00"
+    },
+    "oiYTDnivLKM": {
+      "title": "Deconstructicon 2027 date & venue! #deconstructicon",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-24T19:02:36.513976+00:00"
     }
   },
   "falliti": {}

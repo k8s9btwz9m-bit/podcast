@@ -130,11 +130,42 @@
         <div class="col"><label for="r-in">Solo titoli che contengono</label><input id="r-in" type="text" placeholder="es. data over dogma" autocomplete="off"></div>
         <div class="col"><label for="r-out">Salta titoli che contengono</label><input id="r-out" type="text" placeholder="es. giveaway, live" autocomplete="off"></div>
         <div><span class="lab" id="r-sp-l">Taglia sponsor e sigle</span><button class="sw" type="button" role="switch" aria-checked="true" aria-labelledby="r-sp-l" id="r-sp"></button></div>
+        <div><span class="lab" id="r-sil-l">Taglia i silenzi</span><button class="sw" type="button" role="switch" aria-checked="false" aria-labelledby="r-sil-l" id="r-sil"></button></div>
         <div class="save"><button class="btn primary small" type="submit" id="r-salva" disabled>Salva le regole</button><span class="saved" id="r-esito" aria-live="polite"></span></div>
       </form>
-      <p class="note">Dove non scrivi nulla valgono le impostazioni generali.</p>
+      <p class="note">Dove non scrivi nulla valgono le impostazioni generali. Il taglio dei silenzi accorcia le pause più lunghe di un secondo, solo negli episodi nuovi.</p>
     </div>
   </section>
+
+  <div class="shelf-head"><h2 class="label">Feed speciali</h2></div>
+  <div class="specials">
+    <section class="special" aria-labelledby="t-tutto">
+      <div class="qr" id="tutto-qr"></div>
+      <div>
+        <h3 id="t-tutto">Tutto Nazgûl</h3>
+        <p class="sum" id="tutto-somma"></p>
+        <p class="note">Un solo show da seguire, con gli episodi di tutti i podcast in ordine di data.</p>
+        <button class="btn" type="button" id="tutto-copia"><svg class="i"><use href="#i-copy"/></svg>Copia il feed</button>
+      </div>
+    </section>
+
+    <section class="special" aria-labelledby="t-racc">
+      <div class="qr" id="racc-qr"></div>
+      <div>
+        <h3 id="t-racc">Raccolta clip</h3>
+        <p class="sum" id="racc-somma"></p>
+        <p class="note">Ogni settimana unisce le clip della settimana prima in una puntata. Resta solo l'ultima.</p>
+        <button class="btn" type="button" id="racc-copia"><svg class="i"><use href="#i-copy"/></svg>Copia il feed</button>
+      </div>
+      <form class="set" id="raccolta" novalidate>
+        <div><span class="lab" id="c-on-l">Prepara la raccolta</span><button class="sw" type="button" role="switch" aria-checked="true" aria-labelledby="c-on-l" id="c-on"></button></div>
+        <div><label for="c-clip">Una clip dura al massimo (min)</label><input id="c-clip" type="number" min="1" max="60" inputmode="numeric"></div>
+        <div><label for="c-tot">La puntata dura al massimo (min)</label><input id="c-tot" type="number" min="5" max="120" inputmode="numeric"></div>
+        <fieldset id="c-show"><legend>Da quali show</legend></fieldset>
+        <div class="save"><button class="btn primary small" type="submit" id="c-salva" disabled>Salva la raccolta</button><span class="saved" id="c-esito" aria-live="polite"></span></div>
+      </form>
+    </section>
+  </div>
 
   <div class="low">
     <section class="box" aria-labelledby="t-spazio">

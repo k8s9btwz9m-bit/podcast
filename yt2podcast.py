@@ -36,8 +36,10 @@ from email.utils import format_datetime
 from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape, quoteattr
 
+import montaggio
 import regole as regole_mod
 import stato_giro
+from montaggio import taglia_silenzi
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONFIG_FILE = os.path.join(HERE, "channels.json")
@@ -50,6 +52,14 @@ MAX_TENTATIVI = 3
 LIMITE_SITO_MB = 900
 MOTIVO_SPAZIO = f"spazio esaurito: sito oltre {LIMITE_SITO_MB} MB"
 TIMEOUT_YTDLP = 120
+SLUG_TUTTO = "tutto-nazgul"
+SLUG_RACCOLTA = "raccolta-clip"
+TITOLI_SPECIALI = {SLUG_TUTTO: "Tutto Nazgûl", SLUG_RACCOLTA: "Raccolta clip"}
+# gli stessi valori predefiniti stanno in pannello.py
+RACCOLTA_PREDEFINITA = {"attiva": True, "max_minuti_clip": 15,
+                        "max_minuti_puntata": 60, "escludi": []}
+# oltre, l'mp3 si avvicina al limite di 100 MB per file di GitHub
+MAX_MB_RACCOLTA = 90
 MOTIVO_ATTESA = "non ancora disponibile (diretta o première programmata)"
 MODELLO_ATTESA = r"will begin in|premieres in|live event"
 
@@ -416,6 +426,13 @@ def download_audio(video_id, dest_dir, cfg, regole=None):
     reale = get_duration(path) if sponsor and originale else 0
     # con ffprobe fallito (durata 0) non si sa quanto e' stato tagliato
     tagliati = max(0, originale - reale) if reale else 0
+    silenzi = 0
+    # dopo la misura qui sopra: il silenzio tolto non e' sponsor
+    if (regole.get("silenzi") if regole is not None else cfg.get("taglia_silenzi")):
+        try:
+            silenzi = round(taglia_silenzi(path, cfg))
+        except Exception as e:
+            log(f"    silenzi non tagliati, tengo l'audio intero ({e})")
     jpg = os.path.join(dest_dir, f"{video_id}.jpg")
     image = None
     if os.path.exists(jpg):
@@ -425,7 +442,7 @@ def download_audio(video_id, dest_dir, cfg, regole=None):
             os.remove(jpg)
     return {"file": f"{video_id}.mp3", "image": image,
             "chapters": conta_capitoli(path) if cfg.get("chapters", True) else 0,
-            "tagliati_s": tagliati}, "", ""
+            "tagliati_s": tagliati, "silenzi_s": silenzi}, "", ""
 
 
 def get_duration(path):
@@ -441,6 +458,56 @@ def get_duration(path):
 
 
 # ---------------------------------------------------------------- feed RSS
+
+def _data_iso(testo):
+    try:
+        d = datetime.fromisoformat((testo or "").replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def assicura_date(slug, episodi, video=()):
+    """Da' una data a cio' che non ne ha, una volta sola: poi resta nello stato.
+
+    `episodi` sono quelli salvati, `video` l'elenco appena letto (dal piu'
+    recente). La data inventata rispetta l'ordine che c'era: un video senza data
+    non scavalca quelli che lo precedono. True se e' cambiato un episodio."""
+    dal_feed = {v["id"]: v["published"] for v in video
+                if _data_iso(v.get("published"))}
+    cambiato = False
+    datati = [d for d in (_data_iso(e.get("published")) for e in episodi) if d]
+    ultima = min(datati) if datati else None
+    for ep in episodi:
+        if _data_iso(ep.get("published")):
+            continue
+        if ep["id"] in dal_feed:
+            ep["published"] = dal_feed[ep["id"]]
+        else:
+            if ultima:
+                ultima -= timedelta(seconds=1)
+            else:
+                # nessun riferimento: il giorno in cui il file e' arrivato
+                try:
+                    ultima = datetime.fromtimestamp(os.path.getmtime(os.path.join(
+                        AUDIO_ROOT, slug, ep.get("file") or "")), timezone.utc)
+                except OSError:
+                    ultima = datetime.now(timezone.utc)
+            ep["published"] = ultima.isoformat()
+        cambiato = True
+    salvate = {e["id"]: e["published"] for e in episodi}
+    precedente = None
+    for v in video:
+        if not _data_iso(v.get("published")):
+            if v["id"] in salvate:
+                v["published"] = salvate[v["id"]]
+            elif precedente:
+                v["published"] = (precedente - timedelta(seconds=1)).isoformat()
+            else:
+                v["published"] = datetime.now(timezone.utc).isoformat()
+        precedente = _data_iso(v["published"])
+    return cambiato
+
 
 def rfc822(iso_string):
     try:
@@ -459,45 +526,46 @@ def origine_url(channel):
     return f"https://www.youtube.com/channel/{channel.get('id', '')}"
 
 
-def build_feed(cfg, channel, episodes):
+def _voce_feed(site, slug, ep, titolo=None):
+    """L'<item> di un episodio, o None se il file audio non c'e'."""
+    path = os.path.join(AUDIO_ROOT, slug, ep["file"])
+    if not os.path.exists(path):
+        return None
+    size = os.path.getsize(path)
+    audio_url = f"{site}/audio/{slug}/{ep['file']}"
+    desc = ep.get("description", "")[:3000]
+    guid = ep.get("guid") or f"yt-{ep['id']}"
+    link = ep.get("link") or f"https://www.youtube.com/watch?v={ep['id']}"
+    immagine = ""
+    if ep.get("image") and os.path.exists(
+            os.path.join(AUDIO_ROOT, slug, ep["image"])):
+        img_url = f"{site}/audio/{slug}/{ep['image']}"
+        immagine = f"      <itunes:image href={quoteattr(img_url)}/>\n"
+    return (
+        "    <item>\n"
+        f"      <title>{escape(titolo or ep['title'])}</title>\n"
+        f"      <description>{escape(desc)}</description>\n"
+        f"      <itunes:summary>{escape(desc)}</itunes:summary>\n"
+        f"      <pubDate>{rfc822(ep.get('published'))}</pubDate>\n"
+        f"      <guid isPermaLink=\"false\">{escape(guid)}</guid>\n"
+        f"      <link>{escape(link)}</link>\n"
+        f"      <enclosure url={quoteattr(audio_url)} length=\"{size}\" type=\"audio/mpeg\"/>\n"
+        f"      <itunes:duration>{hhmmss(ep.get('duration'))}</itunes:duration>\n"
+        f"{immagine}"
+        "      <itunes:episodeType>full</itunes:episodeType>\n"
+        "      <itunes:explicit>false</itunes:explicit>\n"
+        "    </item>"
+    )
+
+
+def _scrivi_feed(cfg, channel, items, link):
+    """Scrive docs/SLUG.xml con le voci gia' pronte. Restituisce l'indirizzo."""
     site = cfg["site_url"].rstrip("/")
     slug = channel["slug"]
     feed_url = f"{site}/{slug}.xml"
     cover_url = channel.get("cover") or f"{site}/cover.jpg"
     author = channel.get("author") or cfg.get("author", "")
-    max_ep = int(channel.get("max_episodes", cfg.get("max_episodes", 40)))
     desc_ch = channel.get("description", channel["title"])
-
-    link = origine_url(channel)
-    items = []
-    for ep in episodes[:max_ep]:
-        path = os.path.join(AUDIO_ROOT, slug, ep["file"])
-        if not os.path.exists(path):
-            continue
-        size = os.path.getsize(path)
-        audio_url = f"{site}/audio/{slug}/{ep['file']}"
-        desc = ep.get("description", "")[:3000]
-        immagine = ""
-        if ep.get("image") and os.path.exists(
-                os.path.join(AUDIO_ROOT, slug, ep["image"])):
-            img_url = f"{site}/audio/{slug}/{ep['image']}"
-            immagine = f"      <itunes:image href={quoteattr(img_url)}/>\n"
-        items.append(
-            "    <item>\n"
-            f"      <title>{escape(ep['title'])}</title>\n"
-            f"      <description>{escape(desc)}</description>\n"
-            f"      <itunes:summary>{escape(desc)}</itunes:summary>\n"
-            f"      <pubDate>{rfc822(ep['published'])}</pubDate>\n"
-            f"      <guid isPermaLink=\"false\">yt-{ep['id']}</guid>\n"
-            f"      <link>https://www.youtube.com/watch?v={ep['id']}</link>\n"
-            f"      <enclosure url={quoteattr(audio_url)} length=\"{size}\" type=\"audio/mpeg\"/>\n"
-            f"      <itunes:duration>{hhmmss(ep.get('duration'))}</itunes:duration>\n"
-            f"{immagine}"
-            "      <itunes:episodeType>full</itunes:episodeType>\n"
-            "      <itunes:explicit>false</itunes:explicit>\n"
-            "    </item>"
-        )
-
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
@@ -528,7 +596,187 @@ def build_feed(cfg, channel, episodes):
     with open(os.path.join(DOCS_DIR, f"{slug}.xml"), "w", encoding="utf-8") as f:
         f.write(xml)
     log(f"    feed: docs/{slug}.xml ({len(items)} episodi)")
-    return feed_url, len(items)
+    return feed_url
+
+
+def build_feed(cfg, channel, episodes):
+    site = cfg["site_url"].rstrip("/")
+    max_ep = int(channel.get("max_episodes", cfg.get("max_episodes", 40)))
+    items = [v for v in (_voce_feed(site, channel["slug"], ep)
+                         for ep in episodes[:max_ep]) if v]
+    return _scrivi_feed(cfg, channel, items, origine_url(channel)), len(items)
+
+
+# -------------------------------------------- feed unico e raccolta delle clip
+
+def _canale_speciale(cfg, slug, descrizione):
+    return {"slug": slug, "title": TITOLI_SPECIALI[slug],
+            "description": descrizione,
+            "category": cfg.get("default_category", "Technology"),
+            "cover": f"{cfg['site_url'].rstrip('/')}/cover-{slug}.jpg"}
+
+
+def _copertina_speciale(slug):
+    """La copertina dei feed speciali, dall'icona dell'app, se ancora manca."""
+    sorgente = os.path.join(HERE, "pannello", "copertina-feed.jpg")
+    dest = os.path.join(DOCS_DIR, f"cover-{slug}.jpg")
+    if not os.path.exists(dest) and os.path.exists(sorgente):
+        os.makedirs(DOCS_DIR, exist_ok=True)
+        shutil.copyfile(sorgente, dest)
+
+
+def _episodi_con_data(cfg, channel):
+    """Gli episodi che il feed dello show pubblica, ciascuno con la sua data."""
+    slug = channel["slug"]
+    state_file = os.path.join(STATE_DIR, f"{slug}.json")
+    state = _carica_stato(state_file)
+    if assicura_date(slug, state["episodes"]):
+        save_json(state_file, state)
+    max_ep = int(channel.get("max_episodes", cfg.get("max_episodes", 40)))
+    return state["episodes"][:max_ep]
+
+
+def _quando(ep):
+    return _data_iso(ep.get("published")) or datetime.min.replace(tzinfo=timezone.utc)
+
+
+def crea_feed_tutto(cfg):
+    """Il feed "Tutto Nazgul": gli episodi di tutti gli show, dal piu' recente.
+
+    Punta agli stessi file audio degli show: non ne copia nessuno."""
+    site = cfg["site_url"].rstrip("/")
+    tutti, visti = [], set()
+    for c in cfg.get("channels", []):
+        for ep in _episodi_con_data(cfg, c):
+            if ep["id"] not in visti:
+                visti.add(ep["id"])
+                tutti.append((c, ep))
+    tutti.sort(key=lambda t: _quando(t[1]), reverse=True)
+    items = [v for v in (_voce_feed(site, c["slug"], ep,
+                                    f"{c['title']} · {ep['title']}")
+                         for c, ep in tutti) if v]
+    _copertina_speciale(SLUG_TUTTO)
+    canale = _canale_speciale(cfg, SLUG_TUTTO,
+                              "Gli episodi di tutti i podcast, in ordine di data.")
+    return _scrivi_feed(cfg, canale, items, site), len(items)
+
+
+def regole_raccolta(cfg):
+    return {**RACCOLTA_PREDEFINITA, **(cfg.get("raccolta_clip") or {})}
+
+
+def _settimana_scorsa(adesso):
+    """(lunedi', lunedi' dopo, sigla) della settimana intera appena finita."""
+    oggi = adesso.astimezone().date()
+    fine = oggi - timedelta(days=oggi.weekday())
+    inizio = fine - timedelta(days=7)
+    anno, numero, _g = inizio.isocalendar()
+    return inizio, fine, f"{anno}-W{numero:02d}"
+
+
+MESI = ("gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio",
+        "agosto", "settembre", "ottobre", "novembre", "dicembre")
+
+
+def _periodo(inizio, fine):
+    ultimo = fine - timedelta(days=1)
+    primo = str(inizio.day)
+    if inizio.month != ultimo.month:
+        primo += f" {MESI[inizio.month - 1]}"
+    return f"{primo}–{ultimo.day} {MESI[ultimo.month - 1]}"
+
+
+_unisci_clip = montaggio.unisci_clip
+
+
+def _scegli_clip(cfg, regole, inizio, fine):
+    """Le clip della settimana, dalla piu' vecchia: [(show, episodio, file)].
+
+    Se sono troppe per una puntata, restano fuori le piu' vecchie."""
+    candidate, visti = [], set()
+    for c in cfg.get("channels", []):
+        if c["slug"] in regole["escludi"]:
+            continue
+        for ep in _episodi_con_data(cfg, c):
+            percorso = os.path.join(AUDIO_ROOT, c["slug"], ep["file"])
+            durata = ep.get("duration") or 0
+            if (ep["id"] not in visti and os.path.exists(percorso)
+                    and 0 < durata <= int(regole["max_minuti_clip"]) * 60
+                    and inizio <= _quando(ep).astimezone().date() < fine):
+                visti.add(ep["id"])
+                candidate.append((c, ep, percorso))
+    candidate.sort(key=lambda t: _quando(t[1]), reverse=True)
+    scelte, secondi, byte = [], 0, 0
+    for t in candidate:
+        s, b = t[1]["duration"], os.path.getsize(t[2])
+        if (secondi + s > int(regole["max_minuti_puntata"]) * 60
+                or human_mb(byte + b) > MAX_MB_RACCOLTA):
+            continue
+        scelte.append(t)
+        secondi, byte = secondi + s, byte + b
+    return scelte[::-1]
+
+
+def crea_raccolta(cfg, adesso=None):
+    """Una puntata a settimana con le clip della settimana scorsa.
+
+    Si tiene solo l'ultima, cosi' il sito non cresce. La settimana fatta si
+    ricorda nello stato; se il sito e' pieno si riprova al giro dopo."""
+    regole = regole_raccolta(cfg)
+    state_file = os.path.join(STATE_DIR, f"{SLUG_RACCOLTA}.json")
+    state = _carica_stato(state_file)
+    inizio, fine, settimana = _settimana_scorsa(adesso or datetime.now(timezone.utc))
+    if not regole["attiva"] or state.get("settimana") == settimana:
+        return
+    clip = _scegli_clip(cfg, regole, inizio, fine)
+    if not clip:
+        # non si segna la settimana: un video rimandato puo' ancora arrivare
+        log("\nRaccolta delle clip: nessuna clip nella settimana scorsa")
+        return
+    audio_dir = os.path.join(AUDIO_ROOT, SLUG_RACCOLTA)
+    vecchi = state["episodes"]
+    peso_vecchi = sum(os.path.getsize(p) for p in (
+        os.path.join(audio_dir, e["file"]) for e in vecchi) if os.path.exists(p))
+    stima = sum(os.path.getsize(t[2]) for t in clip)
+    if peso_sito_mb() + human_mb(stima - peso_vecchi) >= LIMITE_SITO_MB:
+        log("\nRaccolta delle clip: sito troppo pieno, non la preparo")
+        return
+    log(f"\nRaccolta delle clip: unisco {len(clip)} clip")
+    _avanza(testo="Preparo la raccolta delle clip…")
+    ident = f"clip-{settimana}"
+    titolo = f"Clip del {_periodo(inizio, fine)}"
+    nomi = [f"{c['title']} · {ep['title']}" for c, ep, _p in clip]
+    percorso = os.path.join(audio_dir, f"{ident}.mp3")
+    inizi = _unisci_clip([(t[2], n) for t, n in zip(clip, nomi)], percorso, cfg, titolo)
+    state["episodes"] = [{
+        "id": ident, "guid": ident, "link": cfg["site_url"].rstrip("/"),
+        "title": titolo, "file": f"{ident}.mp3",
+        "published": datetime.now(timezone.utc).isoformat(),
+        # i tempi in testa: Podcast li fa diventare tocchi
+        "description": "\n".join(
+            f"{hhmmss(s) if s >= 3600 else hhmmss(s)[3:]} {n}"
+            for s, n in zip(inizi, nomi)),
+        "duration": get_duration(percorso), "chapters": len(clip)}]
+    state["settimana"] = settimana
+    save_json(state_file, state)
+    for old in vecchi:
+        if old.get("file") != f"{ident}.mp3":
+            rimuovi_episodio(audio_dir, old)
+
+
+def crea_feed_raccolta(cfg):
+    """Il feed della raccolta, se c'e' almeno una puntata: (indirizzo, quante)."""
+    episodi = _carica_stato(os.path.join(
+        STATE_DIR, f"{SLUG_RACCOLTA}.json"))["episodes"]
+    if not episodi:
+        return None
+    site = cfg["site_url"].rstrip("/")
+    items = [v for v in (_voce_feed(site, SLUG_RACCOLTA, e) for e in episodi) if v]
+    _copertina_speciale(SLUG_RACCOLTA)
+    canale = _canale_speciale(
+        cfg, SLUG_RACCOLTA,
+        "Le clip brevi della settimana in una puntata, un capitolo per clip.")
+    return _scrivi_feed(cfg, canale, items, site), len(items)
 
 
 def _link_podcast(feed_url):
@@ -799,6 +1047,8 @@ def process_channel(cfg, channel):
     if channel.get("manual"):
         log(f"    canale manuale: {len(state['episodes'])} episodi, "
             f"aggiunti a mano con --video")
+        if assicura_date(slug, state["episodes"]):
+            save_json(state_file, state)
         feed_url, count = build_feed(cfg, channel, state["episodes"])
         return _esito(channel, feed_url, count)
 
@@ -837,6 +1087,7 @@ def process_channel(cfg, channel):
                                       "title": v["title"], "reason": motivo,
                                       "kind": tipo})
 
+    assicura_date(slug, state["episodes"], videos)
     # inutile scaricare piu' video di quanti ne terra' il feed
     if all(v.get("published") for v in videos):
         videos.sort(key=lambda v: v["published"], reverse=True)
@@ -882,6 +1133,7 @@ def process_channel(cfg, channel):
         v["image"] = info.get("image")
         v["chapters"] = info.get("chapters", 0)
         v["tagliati_s"] = info.get("tagliati_s", 0)
+        v["silenzi_s"] = info.get("silenzi_s", 0)
         v["duration"] = get_duration(full)
         mb = human_mb(os.path.getsize(full))
         if mb > 95:
@@ -928,7 +1180,8 @@ def process_channel(cfg, channel):
 
 
 CHIAVI_REGOLE = ("min_duration_minutes", "max_duration_minutes",
-                 "title_include", "title_exclude", "sponsorblock")
+                 "title_include", "title_exclude", "sponsorblock",
+                 "taglia_silenzi")
 
 
 def _regole_da_salvare(regole_extra):
@@ -939,7 +1192,7 @@ def _regole_da_salvare(regole_extra):
 
 def _slug_libero(cfg, titolo):
     slug = slugify(titolo)
-    esistenti = {c["slug"] for c in cfg.get("channels", [])}
+    esistenti = {c["slug"] for c in cfg.get("channels", [])} | set(TITOLI_SPECIALI)
     base, n = slug, 2
     while slug in esistenti:
         slug, n = f"{base}-{n}", n + 1
@@ -1078,7 +1331,8 @@ def add_video(url, cfg):
     # nessun filtro di durata qui: se lo chiedi tu, lo scarico
     esito_dl, motivo, tipo = download_audio(
         video_id, audio_dir,
-        dict(cfg, min_duration_minutes=0, max_duration_minutes=0))
+        dict(cfg, min_duration_minutes=0, max_duration_minutes=0,
+             taglia_silenzi=bool(channel.get("taglia_silenzi", False))))
     if tipo or not esito_dl:
         raise Errore(f"Download fallito: {motivo or 'nessun file prodotto'}")
     filename = esito_dl["file"]
@@ -1103,6 +1357,7 @@ def add_video(url, cfg):
         "image": esito_dl.get("image"),
         "chapters": esito_dl.get("chapters", 0),
         "tagliati_s": esito_dl.get("tagliati_s", 0),
+        "silenzi_s": esito_dl.get("silenzi_s", 0),
         "duration": get_duration(full) or durata,
     })
     state["episodes"].sort(key=lambda e: e.get("published", ""), reverse=True)
@@ -1368,6 +1623,7 @@ def rimuovi_singolo(slug, ident):
     rimuovi_episodio(os.path.join(AUDIO_ROOT, slug), ep)
     state["episodes"] = [e for e in state["episodes"] if e.get("id") != ident]
     state["purged"] = sorted(set(state.get("purged", [])) | {ident})
+    assicura_date(slug, state["episodes"])
     save_json(state_file, state)
     # il giro senza elaborare non tocca i feed: questo va rifatto qui
     build_feed(cfg, channel, state["episodes"])
@@ -1451,6 +1707,7 @@ def process_playlist(cfg, channel):
             log(f"    rimosso, non e' piu' in playlist: {ep['title'][:60]}")
             esito["rimossi"] += 1
     state["episodes"] = tenuti
+    assicura_date(slug, state["episodes"])
     for ident in [i for i in falliti if i not in target_ids]:
         del falliti[ident]
 
@@ -1484,6 +1741,7 @@ def process_playlist(cfg, channel):
             "file": info["file"], "image": info.get("image"),
             "chapters": info.get("chapters", 0),
             "tagliati_s": info.get("tagliati_s", 0),
+            "silenzi_s": info.get("silenzi_s", 0),
             "duration": get_duration(full)})
         esito["nuovi"] += 1
 
@@ -1583,7 +1841,24 @@ def giro(cfg, solo=None, azione="aggiorna", elabora=True, errori_extra=None):
 
         _avanza(show=None, titolo=None, video_n=0, video_tot=0,
                 testo="Preparo la pubblicazione")
-        build_index(cfg, show)
+        # la raccolta solo nel giro completo; un suo guasto non ferma il resto
+        if elabora and solo is None:
+            try:
+                crea_raccolta(cfg)
+            except Exception as e:
+                log(f"\nLa raccolta delle clip non e' riuscita: {e}")
+                errori_extra = [*(errori_extra or []), {
+                    "codice": "raccolta",
+                    "messaggio": "La raccolta delle clip non è riuscita",
+                    "rimedio": "Si riprova al prossimo giro."}]
+        speciali = []
+        for slug, crea in ((SLUG_TUTTO, crea_feed_tutto),
+                           (SLUG_RACCOLTA, crea_feed_raccolta)):
+            fatto = crea(cfg)
+            if fatto:
+                speciali.append({"title": TITOLI_SPECIALI[slug],
+                                 "feed_url": fatto[0], "count": fatto[1]})
+        build_index(cfg, show + speciali)
         completato = True
         if cfg.get("git_auto_push", True):
             try:

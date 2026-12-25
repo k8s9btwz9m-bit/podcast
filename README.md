@@ -68,6 +68,20 @@ aspetta fino a 30 minuti.
 
 Valgono per i download nuovi; si spengono dalle impostazioni.
 
+In più, show per show e spento finché non lo accendi ("Taglia i silenzi" nelle
+regole dello show): le pause più lunghe di un secondo si accorciano a 0,4 secondi
+e i capitoli seguono i tagli. Vale solo per gli episodi nuovi.
+
+## Feed speciali
+
+- **Tutto Nazgûl** (`tutto-nazgul.xml`): gli episodi di tutti gli show in ordine
+  di data. Usa gli stessi file audio, non ne copia.
+- **Raccolta clip** (`raccolta-clip.xml`): al primo giro completo della settimana
+  unisce le clip della settimana prima (lunedì–domenica) in una puntata, un
+  capitolo per clip. Di suo una clip è un episodio di 15 minuti al massimo, e la
+  puntata dura al massimo un'ora (restano fuori le clip più vecchie). Si tiene
+  solo l'ultima puntata. Si regola o si spegne dal pannello.
+
 ## Playlist
 
 Una playlist deve essere pubblica o "non in elenco". Lo show la rispecchia:

@@ -92,6 +92,8 @@ def regole_effettive(cfg, channel):
         "solo": _elenco(scelta("title_include", "")),
         "salta": _elenco(scelta("title_exclude", "")),
         "sponsor": bool(scelta("sponsorblock", True)),
+        # solo show per show: senza la sua scelta resta spento
+        "silenzi": bool(channel.get("taglia_silenzi", False)),
     }
 
 

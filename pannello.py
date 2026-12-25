@@ -32,7 +32,13 @@ SLUG = re.compile(r"^[a-z0-9-]+$")
 ID_VIDEO = re.compile(r"^[A-Za-z0-9_-]{11}$")
 QUALITA = {"leggera": "9", "media": "7", "alta": "5"}
 CHIAVI_REGOLE = ("min_duration_minutes", "max_duration_minutes",
-                 "title_include", "title_exclude", "sponsorblock")
+                 "title_include", "title_exclude", "sponsorblock",
+                 "taglia_silenzi")
+# gli stessi nomi e valori predefiniti stanno in yt2podcast.py
+SPECIALI = {"tutto": ("tutto-nazgul", "Tutto Nazgûl"),
+            "raccolta": ("raccolta-clip", "Raccolta clip")}
+RACCOLTA_PREDEFINITA = {"attiva": True, "max_minuti_clip": 15,
+                        "max_minuti_puntata": 60, "escludi": []}
 TIPI_IMMAGINE = {"image/jpeg": "jpg", "image/png": "png",
                  "image/webp": "webp", "image/heic": "heic"}
 TIPI_STATICI = {"/": ("index.html", "text/html; charset=utf-8"),
@@ -285,6 +291,33 @@ def _ultimo_comando(radice, adesso):
     return d
 
 
+def _regole_raccolta(cfg):
+    return {**RACCOLTA_PREDEFINITA, **(cfg.get("raccolta_clip") or {})}
+
+
+def _feed_speciali(radice, cfg):
+    """I due feed che non sono show: indirizzo, episodi e, per la raccolta, le regole."""
+    visti = set()
+    for c in cfg.get("channels", []):
+        massimo = int(c.get("max_episodes", cfg.get("max_episodes", 40)))
+        visti.update(e.get("id") for e in
+                     _stato_show(radice, c.get("slug", "")).get("episodes", [])[:massimo])
+    uscita = {}
+    for chiave, (slug, titolo) in SPECIALI.items():
+        uscita[chiave] = {
+            "slug": slug, "title": titolo, "feed_url": _feed_url(cfg, slug),
+            "pubblicato": os.path.isfile(os.path.join(radice, "docs", slug + ".xml"))}
+    uscita["tutto"]["episodi"] = len(visti)
+    episodi = _stato_show(radice, SPECIALI["raccolta"][0]).get("episodes", [])
+    ultima = episodi[0] if episodi else None
+    uscita["raccolta"].update(
+        _regole_raccolta(cfg),
+        mb=round(_mb_cartella(os.path.join(radice, "docs", "audio",
+                                           SPECIALI["raccolta"][0]))),
+        ultima=ultima and {k: ultima.get(k) for k in ("title", "duration", "chapters")})
+    return uscita
+
+
 def costruisci_stato(radice):
     cfg = _cfg(radice)
     show = []
@@ -313,6 +346,7 @@ def costruisci_stato(radice):
         "fermo_da_36_ore": riuscito is None or adesso - riuscito > SOGLIA_FERMO,
         "prossimo_giro": _prossimo_giro(),
         "show": show,
+        "feed_speciali": _feed_speciali(radice, cfg),
         "impostazioni": {
             "max_episodes": cfg.get("max_episodes", 40),
             "min_duration_minutes": cfg.get("min_duration_minutes", 2),
@@ -343,6 +377,7 @@ def costruisci_show(radice, slug):
             "image": bool(ID_VIDEO.fullmatch(ident))
             and os.path.isfile(os.path.join(audio, ident + ".jpg")),
             "chapters": e.get("chapters", 0), "tagliati_s": e.get("tagliati_s", 0),
+            "silenzi_s": e.get("silenzi_s", 0),
             "nuovo_oggi": bool(ID_VIDEO.fullmatch(ident))
             and _oggi(os.path.join(audio, ident + ".mp3"))})
     saltati = _elenco_saltati(st)
@@ -406,7 +441,7 @@ def _regole_valide(dati):
             modifiche[chiave] = None
         elif chiave in ("min_duration_minutes", "max_duration_minutes"):
             modifiche[chiave] = _intero(v)
-        elif chiave == "sponsorblock":
+        elif chiave in ("sponsorblock", "taglia_silenzi"):
             modifiche[chiave] = _booleano(v)
         else:
             modifiche[chiave] = _elenco_parole(v) or None
@@ -635,14 +670,15 @@ class Gestore(BaseHTTPRequestHandler):
     def _qr(self, slug):
         radice = self.server.radice
         cfg = _cfg(radice)
-        _canale(cfg, slug)
+        if slug not in {s for s, _t in SPECIALI.values()}:
+            _canale(cfg, slug)
         cache = os.path.join(radice, "run", f"qr-{slug}.svg")
         if os.path.isfile(cache):
             return self._file(cache, "image/svg+xml")
         programma = os.path.join(radice, "run", "qr")
         if not os.access(programma, os.X_OK):
             raise Errore(503, "QR non disponibile.")
-        url = costruisci_show(radice, slug)["podcast_url"]
+        url = re.sub(r"^https://", "podcast://", _feed_url(cfg, slug))
         try:
             r = subprocess.run([programma, url], capture_output=True, timeout=30)
         except (OSError, subprocess.TimeoutExpired):
@@ -811,6 +847,30 @@ class Gestore(BaseHTTPRequestHandler):
                     _scrivi_json(_percorso_stato(radice, slug), st)
         self._json(200, {"salvato": True, "regole": {k: c[k] for k in CHIAVI_REGOLE if k in c}})
 
+    def _p_raccolta(self, corpo):
+        radice = self.server.radice
+        modifiche = {}
+        for chiave, v in corpo.items():
+            if chiave == "attiva":
+                modifiche[chiave] = _booleano(v)
+            elif chiave == "max_minuti_clip":
+                modifiche[chiave] = _intero(v, 1, 60)
+            elif chiave == "max_minuti_puntata":
+                modifiche[chiave] = _intero(v, 5, 120)
+            elif chiave == "escludi":
+                if not (isinstance(v, list) and len(v) <= 200 and all(
+                        isinstance(x, str) and SLUG.fullmatch(x) for x in v)):
+                    raise Errore(400, "Elenco di show non valido.")
+                modifiche[chiave] = v
+            else:
+                raise Errore(400, "Impostazione sconosciuta.")
+        self.server.esige_libero()
+        with self.server.blocco, blocco_reale(radice):
+            cfg = _cfg(radice)
+            cfg["raccolta_clip"] = {**_regole_raccolta(cfg), **modifiche}
+            _scrivi_json(os.path.join(radice, "channels.json"), cfg)
+        self._json(200, {"salvato": True})
+
     def _p_impostazioni(self, corpo):
         radice = self.server.radice
         modifiche = {}
@@ -842,7 +902,8 @@ POST_API = {
     "/api/singolo": "_p_singolo", "/api/riprova": "_p_riprova",
     "/api/aggiorna-programma": "_p_aggiorna_programma",
     "/api/apri-cartella": "_p_apri_cartella", "/api/copertina": None,
-    "/api/regole": "_p_regole", "/api/impostazioni": "_p_impostazioni"}
+    "/api/regole": "_p_regole", "/api/impostazioni": "_p_impostazioni",
+    "/api/raccolta": "_p_raccolta"}
 
 
 def main():

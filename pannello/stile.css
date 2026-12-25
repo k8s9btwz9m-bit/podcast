@@ -226,6 +226,20 @@ img.cerchio { transform: scale(var(--zoom, 1.43)); }
 .sw[aria-checked="true"]::after { transform: translateX(16px); background: var(--amber-ink); }
 .note { margin-top: 12px; color: var(--muted); font-size: 13px; }
 
+/* feed speciali */
+.specials { margin-top: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
+.special { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 0 18px; align-items: start; padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: var(--panel); }
+.special > * { min-width: 0; }
+.special h3 { font: 700 26px/1.05 var(--display); }
+.special .sum { margin-top: 4px; font-size: 13.5px; }
+.special .note { margin: 6px 0 12px; }
+.special .set { grid-column: 1 / -1; margin-top: 14px; border-top: 1px solid var(--line); }
+.special fieldset { border: 0; margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.special legend { float: left; width: 100%; padding: 0; margin-bottom: 4px; }
+.special fieldset label { display: inline-flex; align-items: center; gap: 7px; flex: none; color: var(--muted); }
+.special fieldset input { width: 15px; height: 15px; accent-color: var(--amber); }
+@media (max-width: 860px) { .specials { grid-template-columns: minmax(0, 1fr); } }
+
 /* fascia bassa */
 .low { margin-top: 34px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px; }
 .box h3 { padding-bottom: 10px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; }

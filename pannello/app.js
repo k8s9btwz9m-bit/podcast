@@ -209,6 +209,7 @@
     disegnaScaffale();
     disegnaSpazio();
     aggiornaImpostazioni();
+    disegnaSpeciali();
     disegnaSaltatiGiro();
   }
 
@@ -584,6 +585,7 @@
     if (e.nuovo_oggi) meta.append(el("em", null, "nuovo oggi"));
     if (e.chapters > 0) meta.append(el("span", null, plurale(e.chapters, "capitolo", "capitoli")));
     if (e.tagliati_s > 0) meta.append(el("span", null, "tagliati " + durata(e.tagliati_s) + " di sponsor"));
+    if (e.silenzi_s > 0) meta.append(el("span", null, "tolti " + durata(e.silenzi_s) + " di silenzio"));
     const elimina = el("button", { class: "ep-del", type: "button", title: "Elimina",
                                    "aria-label": "Elimina l'episodio " + e.title }, "×");
     elimina.disabled = !!occupato;
@@ -779,6 +781,7 @@
   let slugRegole = null;
   let sponsorToccato = false;
   collega($("r-sp"), fr, () => { sponsorToccato = true; });
+  collega($("r-sil"), fr);
 
   function aggiornaRegole(d) {
     const nuovoShow = slugRegole !== d.slug;
@@ -795,6 +798,7 @@
     $("r-out").value = parole(r.title_exclude);
     interruttore($("r-sp"), r.sponsorblock != null ? r.sponsorblock : g.sponsorblock);
     sponsorToccato = false;
+    interruttore($("r-sil"), !!r.taglia_silenzi);
     fr.pulito();
   }
 
@@ -808,7 +812,8 @@
         min_duration_minutes: numero($("r-min"), "durata minima", 0),
         max_duration_minutes: numero($("r-max"), "durata massima", 0),
         title_include: $("r-in").value.trim(),
-        title_exclude: $("r-out").value.trim()
+        title_exclude: $("r-out").value.trim(),
+        taglia_silenzi: interruttore($("r-sil"))
       };
     } catch (e) {
       fr.dire("Scrivi un numero intero di minuti, oppure lascia vuoto.", true);
@@ -877,6 +882,82 @@
     }
   });
 
+  // ------------------------------------------------------------ feed speciali
+  const fc = modulo($("raccolta"), $("c-salva"), $("c-esito"));
+  collega($("c-on"), fc);
+
+  function disegnaQr(box, f) {
+    if (!cambiato("qr-" + f.slug, f.title)) return;
+    const img = el("img", { src: "/qr/" + f.slug + ".svg", alt: "Codice QR di " + f.title,
+                            width: "35", height: "35" });
+    img.addEventListener("error", () => {
+      box.replaceChildren(el("span", { class: "none", role: "img" }, "QR non disponibile"));
+    });
+    box.replaceChildren(img);
+  }
+
+  function disegnaSpeciali() {
+    const t = S.feed_speciali.tutto, r = S.feed_speciali.raccolta;
+    disegnaQr($("tutto-qr"), t);
+    disegnaQr($("racc-qr"), r);
+    testo($("tutto-somma"), plurale(t.episodi, "episodio", "episodi") +
+      (t.pubblicato ? "" : " · il feed nasce al prossimo giro"));
+    testo($("racc-somma"), r.ultima
+      ? r.ultima.title + " · " + plurale(r.ultima.chapters, "clip", "clip") + " · " +
+        durata(r.ultima.duration) + " · " + r.mb + " MB"
+      : "Nessuna puntata ancora: la prima nasce al prossimo giro con delle clip.");
+    $("racc-copia").disabled = !r.pubblicato;
+    $("tutto-copia").disabled = !t.pubblicato;
+
+    if (!fc.puoRiempire()) return;
+    interruttore($("c-on"), r.attiva);
+    $("c-clip").value = r.max_minuti_clip;
+    $("c-tot").value = r.max_minuti_puntata;
+    if (cambiato("c-show", [S.show.map((s) => [s.slug, s.title]), r.escludi])) {
+      $("c-show").replaceChildren(el("legend", null, "Da quali show"), ...S.show.map((s) => {
+        const c = el("input", { type: "checkbox", value: s.slug });
+        c.checked = !r.escludi.includes(s.slug);
+        return el("label", null, c, el("span", null, s.title));
+      }));
+    }
+    fc.pulito();
+  }
+
+  async function copiaFeed(chiave) {
+    if (!S) return;
+    const url = S.feed_speciali[chiave].feed_url;
+    if (await copiaTesto(url)) avvisa("Indirizzo del feed copiato");
+    else avvisa("Non riesco a copiare: l'indirizzo è " + url, true);
+  }
+  $("tutto-copia").addEventListener("click", () => copiaFeed("tutto"));
+  $("racc-copia").addEventListener("click", () => copiaFeed("raccolta"));
+
+  $("raccolta").addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    let corpo;
+    try {
+      const clip = numero($("c-clip"), "clip", 1, 60);
+      const tot = numero($("c-tot"), "puntata", 5, 120);
+      if (clip == null || tot == null) throw new Error("vuoto");
+      corpo = {
+        attiva: interruttore($("c-on")), max_minuti_clip: clip, max_minuti_puntata: tot,
+        escludi: Array.from($("c-show").querySelectorAll("input:not(:checked)"), (c) => c.value)
+      };
+    } catch (e) {
+      fc.dire("Una clip va da 1 a 60 minuti, la puntata da 5 a 120.", true);
+      return;
+    }
+    $("c-salva").disabled = true;
+    const r = await azione("/api/raccolta", corpo);
+    if (r && r.ok) {
+      fc.pulito();
+      fc.dire("Salvata. Vale dalla prossima puntata.", false);
+    } else {
+      $("c-salva").disabled = false;
+      if (r) fc.dire(frase(r), true);
+    }
+  });
+
   // ------------------------------------------------------------ fascia bassa
   function disegnaSpazio() {
     const sp = S.spazio;
@@ -888,15 +969,18 @@
     testo($("sp-cron-nota"), "A " + sp.soglia_mb + " MB si azzera da sola e riparte da capo.");
     testo($("sp-sito"), sp.sito_mb + " MB di " + sp.limite_sito_mb + " MB");
 
-    if (!cambiato("spazio", [S.show.map((s) => [s.slug, s.title, s.mb]), sp.limite_sito_mb])) return;
+    // la puntata della raccolta pesa sul sito come uno show
+    const racc = S.feed_speciali.raccolta;
+    const voci = racc.mb > 0 ? S.show.concat([racc]) : S.show;
+    if (!cambiato("spazio", [voci.map((s) => [s.slug, s.title, s.mb]), sp.limite_sito_mb])) return;
     const barra = $("sp-sito-barra");
-    barra.setAttribute("aria-label", "Spazio per show: " + S.show.map((s) => s.title + " " + s.mb + " MB").join(", "));
-    barra.replaceChildren(...S.show.filter((s) => s.mb > 0).map((s) => {
-      const i = el("i", { class: "c" + (S.show.indexOf(s) % 5 + 1), title: s.title + ": " + s.mb + " MB" });
+    barra.setAttribute("aria-label", "Spazio per show: " + voci.map((s) => s.title + " " + s.mb + " MB").join(", "));
+    barra.replaceChildren(...voci.filter((s) => s.mb > 0).map((s) => {
+      const i = el("i", { class: "c" + (voci.indexOf(s) % 5 + 1), title: s.title + ": " + s.mb + " MB" });
       i.style.width = pc(s.mb, sp.limite_sito_mb) + "%";
       return i;
     }));
-    $("sp-legenda").replaceChildren(...S.show.map((s, n) =>
+    $("sp-legenda").replaceChildren(...voci.map((s, n) =>
       el("li", null, el("i", { class: "c" + (n % 5 + 1) }), s.title, el("b", null, s.mb + " MB"))));
   }
 

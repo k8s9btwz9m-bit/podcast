@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "id": "QL_WgFJP7FU",
+      "title": "Creationist's own argument against evolution BACKFIRES",
+      "published": "2026-12-25T14:00:01+00:00",
+      "description": "At least he was there in good faith, kind of? Recorded 12/9/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
+      "file": "QL_WgFJP7FU.mp3",
+      "image": "QL_WgFJP7FU.jpg",
+      "chapters": 0,
+      "tagliati_s": 1,
+      "silenzi_s": 0,
+      "duration": 1603
+    },
+    {
       "id": "hXmqCz7uWGs",
       "title": "MattGPT gets DESTROYED by the number 6",
       "published": "2026-12-24T14:00:10+00:00",
@@ -65,17 +77,6 @@
       "chapters": 0,
       "tagliati_s": 1,
       "duration": 7134
-    },
-    {
-      "id": "czIh3Jpei7o",
-      "title": "Atheist DEMOLISHES idealist idiot with a single dot",
-      "published": "2026-12-10T14:00:33+00:00",
-      "description": "But in all seriousness CosmicMan was a good interlocutor. Recorded 11/27/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
-      "file": "czIh3Jpei7o.mp3",
-      "image": "czIh3Jpei7o.jpg",
-      "chapters": 0,
-      "tagliati_s": 1,
-      "duration": 4203
     }
   ],
   "skipped": [
@@ -87,6 +88,7 @@
     "4l7CkmVPp6E",
     "4xYaE557huI",
     "6MANUMx6GRQ",
+    "82LAOkN5usQ",
     "BXztOXkrb3A",
     "EbKqb0tuaLY",
     "Gpnuc8DzZvE",
@@ -215,6 +217,7 @@
     "bL6YNDFrqmQ",
     "bkwANj-ETwc",
     "brZkOvVIlz4",
+    "czIh3Jpei7o",
     "dMF0gMAHJZ0",
     "e85Tiq9JBfw",
     "eAPFFPR3F9M",
@@ -391,6 +394,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-24T19:00:13.740888+00:00"
+    },
+    "82LAOkN5usQ": {
+      "title": "GOD vs. PHYSICIST - Debate Dr. Blitz [12/25/2026] [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-25T19:12:47.737048+00:00"
     }
   },
   "falliti": {}

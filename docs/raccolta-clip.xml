@@ -7,7 +7,7 @@
     <description>Le clip brevi della settimana in una puntata, un capitolo per clip.</description>
     <link>https://k8s9btwz9m-bit.github.io/podcast</link>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:01:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:01:00 +0000</lastBuildDate>
     <atom:link href="https://k8s9btwz9m-bit.github.io/podcast/raccolta-clip.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://k8s9btwz9m-bit.github.io/podcast/cover-raccolta-clip.jpg</url>
@@ -21,14 +21,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>Clip del 14–20 dicembre</title>
-      <description>00:00 Dan McClellan · Zeitgeist got pretty much everything wrong</description>
-      <itunes:summary>00:00 Dan McClellan · Zeitgeist got pretty much everything wrong</itunes:summary>
-      <pubDate>Fri, 25 Dec 2026 19:20:11 +0000</pubDate>
-      <guid isPermaLink="false">clip-2026-W51</guid>
+      <title>Clip del 21–27 dicembre</title>
+      <description>00:00 Dan McClellan · Did scholars just confirm the date of Jesus’ birth?
+12:07 Dan McClellan · What we get wrong about Luke's Nativity</description>
+      <itunes:summary>00:00 Dan McClellan · Did scholars just confirm the date of Jesus’ birth?
+12:07 Dan McClellan · What we get wrong about Luke's Nativity</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 07:01:00 +0000</pubDate>
+      <guid isPermaLink="false">clip-2026-W52</guid>
       <link>https://k8s9btwz9m-bit.github.io/podcast</link>
-      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/raccolta-clip/clip-2026-W51.mp3" length="4276166" type="audio/mpeg"/>
-      <itunes:duration>00:13:25</itunes:duration>
+      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/raccolta-clip/clip-2026-W52.mp3" length="8462328" type="audio/mpeg"/>
+      <itunes:duration>00:26:47</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

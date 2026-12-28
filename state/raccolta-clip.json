@@ -1,18 +1,18 @@
 {
   "episodes": [
     {
-      "id": "clip-2026-W51",
-      "guid": "clip-2026-W51",
+      "id": "clip-2026-W52",
+      "guid": "clip-2026-W52",
       "link": "https://k8s9btwz9m-bit.github.io/podcast",
-      "title": "Clip del 14–20 dicembre",
-      "file": "clip-2026-W51.mp3",
-      "published": "2026-12-25T19:20:11.244810+00:00",
-      "description": "00:00 Dan McClellan · Zeitgeist got pretty much everything wrong",
-      "duration": 805,
-      "chapters": 1
+      "title": "Clip del 21–27 dicembre",
+      "file": "clip-2026-W52.mp3",
+      "published": "2026-12-28T07:01:00.072797+00:00",
+      "description": "00:00 Dan McClellan · Did scholars just confirm the date of Jesus’ birth?\n12:07 Dan McClellan · What we get wrong about Luke's Nativity",
+      "duration": 1607,
+      "chapters": 2
     }
   ],
   "skipped_info": {},
   "falliti": {},
-  "settimana": "2026-W51"
+  "settimana": "2026-W52"
 }

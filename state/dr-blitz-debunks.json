@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "id": "vCZ14tpkc9I",
+      "title": "Moon landing denier MAKES UP an insane NASA conspiracy",
+      "published": "2026-12-31T14:00:02+00:00",
+      "description": "We kind of just went everywhere here. Recorded 12/17/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
+      "file": "vCZ14tpkc9I.mp3",
+      "image": "vCZ14tpkc9I.jpg",
+      "chapters": 0,
+      "tagliati_s": 1,
+      "silenzi_s": 0,
+      "duration": 3529
+    },
+    {
       "id": "fv-t457cBXs",
       "title": "DEBUNKED: \"AI has exposed decades of academic fraud\"",
       "published": "2026-12-30T16:00:16+00:00",
@@ -71,18 +83,6 @@
       "tagliati_s": 1,
       "silenzi_s": 0,
       "duration": 1879
-    },
-    {
-      "id": "49M8D9yJqGE",
-      "title": "Bill enters the ZEPTOVERSE",
-      "published": "2026-12-26T14:00:21+00:00",
-      "description": "Title courtesy of a chatter. Recorded 12/9/2026.\n\n-----------------------------\n\nMAIN CHANNEL\nhttps://www.youtube.com/@blitzphd\n-----------------------------\nWEBSITE\nhttps://blitz.phd\n-----------------------------\nSUPPORT STREAM:\nhttps://cash.app/$blitzphd\nhttps://buymeacoffee.com/drblitzphd\n-----------------------------\nSOCIAL MEDIA:\nTikTok: https://www.tiktok.com/@blitzphd\nInstagram: https://www.instagram.com/blitzphd/\nDiscord: https://discord.com/invite/cj5ZFU6Afx\nLinktree: https://linktr.ee/drblitzphd\n\nSONG CREDIT:\nLyrics by: GretchenZ \nProduced by: DJ ARPY\nMusicians: Jamnik06,  Nektu, NobodyOnFire, Ray_Spike, Austin Sims.",
-      "file": "49M8D9yJqGE.mp3",
-      "image": "49M8D9yJqGE.jpg",
-      "chapters": 5,
-      "tagliati_s": 1,
-      "silenzi_s": 0,
-      "duration": 1630
     }
   ],
   "skipped": [
@@ -96,6 +96,7 @@
     "6MANUMx6GRQ",
     "82LAOkN5usQ",
     "BXztOXkrb3A",
+    "CB4m6xzDKCY",
     "EbKqb0tuaLY",
     "Gpnuc8DzZvE",
     "HsZk0PfQAXA",
@@ -161,6 +162,7 @@
     "3EqQfcyDn2Y",
     "3Hy0yy7F4T0",
     "486WHhIAapY",
+    "49M8D9yJqGE",
     "4MgxsdsNR1U",
     "5RpLztbC_aU",
     "6lvYUvUcyxQ",
@@ -427,6 +429,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-29T19:01:30.858637+00:00"
+    },
+    "CB4m6xzDKCY": {
+      "title": "GOD vs. PHYSICIST - Debate Dr. Blitz [12/31/2026] [H]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2026-12-31T19:00:15.050915+00:00"
     }
   },
   "falliti": {}

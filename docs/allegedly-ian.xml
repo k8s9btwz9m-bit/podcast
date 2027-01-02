@@ -7,7 +7,7 @@
     <description>Audio dei video del canale YouTube Allegedly Ian.</description>
     <link>https://www.youtube.com/channel/UCOzmuM47VdmZzJIZbCyib3Q</link>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 07:01:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 19:07:52 +0000</lastBuildDate>
     <atom:link href="https://k8s9btwz9m-bit.github.io/podcast/allegedly-ian.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://k8s9btwz9m-bit.github.io/podcast/cover-allegedly-ian.jpg</url>
@@ -20,6 +20,51 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Can You Love Your Neighbor and Own Him? He Says Yes</title>
+      <description>I talked to miguelisip7, a Christian who says the patterns of this world point to God.
+
+Timestamps:
+00:00 - Suffering, house rules, and God
+05:20 - Can you love your slaves?
+11:10 - Divorce, Egypt, and slavery laws
+18:20 - Defining slavery: "My boss owns me"
+
+Join the conversation: Can you love someone and own them as property? If God only tolerated slavery, why not just ban it? And does your boss own you? Let me know your thoughts in the comments!
+
+If you enjoy philosophy, ethics, and theology, make sure to subscribe and hit the notification bell.
+
+Join my Community on Discord: https://discord.gg/allegedlyian
+^^ Saturday Reading Group! We're currently covering "On Virtue Ethics" by Rosalind Hursthouse.
+
+#Atheism #Debate #Christianity #Bible #Ethics #AllegedlyIan #Philosophy #Theism
+https://linktr.ee/allegedly.ian</description>
+      <itunes:summary>I talked to miguelisip7, a Christian who says the patterns of this world point to God.
+
+Timestamps:
+00:00 - Suffering, house rules, and God
+05:20 - Can you love your slaves?
+11:10 - Divorce, Egypt, and slavery laws
+18:20 - Defining slavery: "My boss owns me"
+
+Join the conversation: Can you love someone and own them as property? If God only tolerated slavery, why not just ban it? And does your boss own you? Let me know your thoughts in the comments!
+
+If you enjoy philosophy, ethics, and theology, make sure to subscribe and hit the notification bell.
+
+Join my Community on Discord: https://discord.gg/allegedlyian
+^^ Saturday Reading Group! We're currently covering "On Virtue Ethics" by Rosalind Hursthouse.
+
+#Atheism #Debate #Christianity #Bible #Ethics #AllegedlyIan #Philosophy #Theism
+https://linktr.ee/allegedly.ian</itunes:summary>
+      <pubDate>Sat, 02 Jan 2027 17:57:28 +0000</pubDate>
+      <guid isPermaLink="false">yt-4enWj06f7nA</guid>
+      <link>https://www.youtube.com/watch?v=4enWj06f7nA</link>
+      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/allegedly-ian/4enWj06f7nA.mp3" length="8824104" type="audio/mpeg"/>
+      <itunes:duration>00:26:24</itunes:duration>
+      <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/allegedly-ian/4enWj06f7nA.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>MattGPT Brings the Worst Comeback Attempt Ever</title>
       <description>MattGPT came back to defend God as the eternal creator.
@@ -239,19 +284,6 @@ https://linktr.ee/allegedly.ian</itunes:summary>
       <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/allegedly-ian/hmJu87F8kiE.mp3" length="10045566" type="audio/mpeg"/>
       <itunes:duration>00:30:10</itunes:duration>
       <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/allegedly-ian/hmJu87F8kiE.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Christian Admits He's Clueless, But Insists He's Right!</title>
-      <description></description>
-      <itunes:summary></itunes:summary>
-      <pubDate>Mon, 30 Nov 2026 23:09:47 +0000</pubDate>
-      <guid isPermaLink="false">yt-zzX-Nt5FsD0</guid>
-      <link>https://www.youtube.com/watch?v=zzX-Nt5FsD0</link>
-      <enclosure url="https://k8s9btwz9m-bit.github.io/podcast/audio/allegedly-ian/zzX-Nt5FsD0.mp3" length="12982708" type="audio/mpeg"/>
-      <itunes:duration>00:39:46</itunes:duration>
-      <itunes:image href="https://k8s9btwz9m-bit.github.io/podcast/audio/allegedly-ian/zzX-Nt5FsD0.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

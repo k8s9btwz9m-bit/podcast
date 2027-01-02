@@ -95,6 +95,7 @@
     "E1YDNyyTewA",
     "F9rm9E3D8uE",
     "FCIEhftnNig",
+    "Fck3VLEZRLI",
     "GCzTFxsUeBQ",
     "JBp_rQYUEtQ",
     "L7ri6JsakeA",
@@ -374,6 +375,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-24T19:02:36.513976+00:00"
+    },
+    "Fck3VLEZRLI": {
+      "title": "Responding to Dr. Greg Lanier’s criticisms of me",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2027-01-02T19:03:57.213141+00:00"
     }
   },
   "falliti": {}

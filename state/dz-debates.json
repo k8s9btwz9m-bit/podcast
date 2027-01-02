@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "id": "b7RKy_e3Pmk",
+      "title": "LOOK AT THE TREES genius learns that the bible is trash",
+      "published": "2027-01-02T17:27:41+00:00",
+      "description": "JOIN TO GET CHEATSHEET/PERKS\nhttps://www.youtube.com/@DZDebates/join\n---------------------------------------------\nMAIN CHANNEL\nhttps://www.youtube.com/@Deconstruction_Zone\n---------------------------------------------\nSUPPORT STREAM:\nhttps://venmo.com/u/JHCOFFEEFUND\nhttps://www.paypal.com/paypalme/JHCOFFEEFUND\nhttps://cash.app/$JHCOFFEEFUND\nhttps://www.patreon.com/Deconstruction_Zone\n---------------------------------------------\nSOCIAL MEDIA:\nhttps://www.tiktok.com/@deconstruction.zone\nhttps://www.twitch.tv/deconstructionzone_\nhttps://www.youtube.com/@Deconstruction_Zone\nhttps://www.youtube.com/@DZDebates\nhttps://www.instagram.com/deconstruction_zone/\nhttps://discord.com/invite/WmeAmrhkxZ\nhttps://linktr.ee/justin_____",
+      "file": "b7RKy_e3Pmk.mp3",
+      "image": "b7RKy_e3Pmk.jpg",
+      "chapters": 0,
+      "tagliati_s": 0,
+      "silenzi_s": 0,
+      "duration": 2061
+    },
+    {
       "id": "20yG3YeQKKY",
       "title": "Stubborn Christian thrown under the bus by his own debate partner",
       "published": "2026-12-31T18:35:25+00:00",
@@ -68,17 +80,6 @@
       "chapters": 0,
       "tagliati_s": 0,
       "duration": 916
-    },
-    {
-      "id": "ER10wqiSeWs",
-      "title": "Why the resurrection and prophecies are not evidence of God",
-      "published": "2026-12-07T23:32:47+00:00",
-      "description": "JOIN TO GET CHEATSHEET/PERKS\nhttps://www.youtube.com/@DZDebates/join\n---------------------------------------------\nMAIN CHANNEL\nhttps://www.youtube.com/@Deconstruction_Zone\n---------------------------------------------\nSUPPORT STREAM:\nhttps://venmo.com/u/JHCOFFEEFUND\nhttps://www.paypal.com/paypalme/JHCOFFEEFUND\nhttps://cash.app/$JHCOFFEEFUND\nhttps://www.patreon.com/Deconstruction_Zone\n---------------------------------------------\nSOCIAL MEDIA:\nhttps://www.tiktok.com/@deconstruction.zone\nhttps://www.twitch.tv/deconstructionzone_\nhttps://www.youtube.com/@Deconstruction_Zone\nhttps://www.youtube.com/@DZDebates\nhttps://www.instagram.com/deconstruction_zone/\nhttps://discord.com/invite/WmeAmrhkxZ\nhttps://linktr.ee/justin_____",
-      "file": "ER10wqiSeWs.mp3",
-      "image": "ER10wqiSeWs.jpg",
-      "chapters": 0,
-      "tagliati_s": 1,
-      "duration": 4399
     }
   ],
   "skipped": [
@@ -88,6 +89,7 @@
     "7WHxtlyv7pk",
     "C_wGyzdKY98",
     "D-258im1zb8",
+    "EfP1dov2X4Q",
     "HTtdmEqYhWg",
     "J3QiH5Ap5Uc",
     "J756cDcnhCY",
@@ -142,6 +144,7 @@
     "CEr4vtNDFfw",
     "Dk9zPF5evrk",
     "DuH5yY3AxWs",
+    "ER10wqiSeWs",
     "GDX07HYavNQ",
     "Gld7ZeFviMc",
     "HiifUdSm32U",
@@ -263,6 +266,12 @@
       "reason": "fuori dai limiti di durata",
       "kind": "regola",
       "date": "2026-12-25T08:30:38.403412+00:00"
+    },
+    "EfP1dov2X4Q": {
+      "title": "LIVE DEBATE [2027 is live but god is dead]  1/1/2027 [V]",
+      "reason": "fuori dai limiti di durata",
+      "kind": "regola",
+      "date": "2027-01-02T19:05:32.744214+00:00"
     }
   },
   "falliti": {}

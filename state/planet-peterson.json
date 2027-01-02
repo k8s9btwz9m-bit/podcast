@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "id": "0ifZ7jyzRQw",
+      "title": "Epic Rapture Fails",
+      "duration": 672,
+      "published": "2027-01-02T07:00:09.012226+00:00",
+      "description": "",
+      "file": "0ifZ7jyzRQw.mp3",
+      "image": "0ifZ7jyzRQw.jpg",
+      "chapters": 5,
+      "tagliati_s": 1,
+      "silenzi_s": 0
+    },
+    {
       "id": "k_PdlvOYp34",
       "title": "Guest Forgot to Crunch the Numbers",
       "published": "2026-12-15T19:00:02+00:00",
@@ -65,17 +77,6 @@
       "chapters": 0,
       "tagliati_s": 1,
       "duration": 783
-    },
-    {
-      "id": "XRJXe1bEtls",
-      "title": "Book Say Thing, Therefore True",
-      "published": "2026-12-06T19:00:13+00:00",
-      "description": "My websites\nhttps://www.planetpetersonscience.com/\nhttps://www.ericpetersonbooks.com/\n-------------------------------------------------------------------\nPATREON (comes with ad-free videos and free stuff)\nhttps://patreon.com/planetpeterson\n-------------------------------------------------------------------\nBOOKS, MERCH, AND MORE\nhttps://planetpeterson.myshopify.com/\nhttps://www.ericpetersonbooks.com/\nhttps://www.paypal.com/paypalme/planetpeterson\nhttps://account.venmo.com/u/Eric-Peterson-532\n -------------------------------------------------------------------\nSOCIAL MEDIA\nhttps://discord.gg/qyA6CVGFNz\nhttps://www.instagram.com/planetpeterson/\nhttps://www.tiktok.com/@planet_peterson\nhttps://x.com/PetersonPlanet\n -------------------------------------------------------------------\nWant to send me something? \nPO Box 212 Visalia CA, 93279 (if using FedEx or UPS send to 111 W Acequia Ave, 212 Visalia CA, 93291)\nIMPORTANT: If you send me something, please email me at planetpetersonscience@gmail.com (I don't check my PO Box often)",
-      "file": "XRJXe1bEtls.mp3",
-      "image": "XRJXe1bEtls.jpg",
-      "chapters": 1,
-      "tagliati_s": 0,
-      "duration": 519
     }
   ],
   "skipped": [
@@ -164,6 +165,7 @@
     "WG13j78t-j4",
     "WgMhkPuVXnM",
     "Wk0HulcLYlg",
+    "XRJXe1bEtls",
     "YdACsbdvct8",
     "YdwOkSnHB7o",
     "Z6S0y1w36i0",
